@@ -1,6 +1,6 @@
 # ZEIT.IO Docs
 
-This is the user documentation for [ZEIT.IO](https://zeit.io). 
+This is the user documentation for [ZEIT.IO](https://zeit.io).
 The documentation is build as static pages with [mkdocs-material](https://squidfunk.github.io/mkdocs-material/).
 
 ## Dependencies
@@ -23,13 +23,13 @@ pip install mkdocs mkdocs-material mkdocs-i18n
 
 ## Commands
 
-Start the locale dev server: 
+Start the locale dev server:
 
 ```
 mkdocs serve
 ```
 
-Build the static sites for deployment: 
+Build the static sites for deployment:
 
 ```
 mkdocs build
