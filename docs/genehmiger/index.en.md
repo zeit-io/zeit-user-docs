@@ -201,7 +201,7 @@ to adjust the weekdays.
 
 ### I don't want to be an approver. How can I resign?
 
-Open "Settings" and then "Approval process". Click "Resign" next to the project and confirm. The person who added you is informed by email. You cannot undo this yourself, the organisation would have to add you again.
+Open "Settings" and then "Approval process". Click "Resign" next to the project and confirm. After that, you no longer have access to the project and get no more approval requests or reminders for it. If you need timesheets for your records, export them first. The person who added you is informed by email. You cannot undo this yourself, the organisation would have to add you again.
 
 ### Can I approve only part of a timesheet or expense submission?
 
@@ -246,6 +246,10 @@ If you also have permissions in the organisation, the link opens the organisatio
 ### Can I approve without a ZEIT.IO account?
 
 Yes, if the organisation adds you as an "Approver without login". You then decide directly via the personal link in the email, but you have no approver context and no overview. Don't share this link, because anyone who knows it can decide in your place.
+
+### My link has expired. What can I do?
+
+Ask the organisation to resend the approval email, it contains a new link. This works as long as the submission has not been decided yet. Only an "Approver without login" is affected: your personal link is valid for 14 days, and reminders do not extend it. After that, you also get no more emails about this submission. If you need a timesheet for your records, download it before then.
 
 ### What do I do when I'm on vacation?
 
@@ -306,7 +310,7 @@ itself, contact our support at [support@zeit.io](mailto:support@zeit.io).
           "name": "I don't want to be an approver. How can I resign?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Open \"Settings\" and then \"Approval process\". Click \"Resign\" next to the project and confirm. The person who added you is informed by email. You cannot undo this yourself, the organisation would have to add you again."
+            "text": "Open \"Settings\" and then \"Approval process\". Click \"Resign\" next to the project and confirm. After that, you no longer have access to the project and get no more approval requests or reminders for it. If you need timesheets for your records, export them first. The person who added you is informed by email. You cannot undo this yourself, the organisation would have to add you again."
           }
         },
         {
@@ -395,6 +399,14 @@ itself, contact our support at [support@zeit.io](mailto:support@zeit.io).
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes, if the organisation adds you as an \"Approver without login\". You then decide directly via the personal link in the email, but you have no approver context and no overview. Don't share this link, because anyone who knows it can decide in your place."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My link has expired. What can I do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ask the organisation to resend the approval email, it contains a new link. This works as long as the submission has not been decided yet. Only an \"Approver without login\" is affected: your personal link is valid for 14 days, and reminders do not extend it. After that, you also get no more emails about this submission. If you need a timesheet for your records, download it before then."
           }
         },
         {

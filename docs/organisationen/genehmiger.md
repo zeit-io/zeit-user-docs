@@ -108,6 +108,20 @@ Der Link ist in diesem Fall diesem speziellen Genehmiger und Timesheet zugeordne
 Wenn im Projekt zwei **Genehmiger ohne Login** eingetragen sind, dann bekommt jeder Genehmiger seinen eigenen Link zum Timesheet zugeschickt. 
 
 Der Genehmiger kann dann auf den Link klicken und das Timesheet einsehen, kommentieren, genehmigen oder ablehnen.
+Für eingereichte Ausgaben funktioniert das genauso.
+
+### Wie lange ist der Link gültig?
+
+**Der Link ist 14 Tage gültig.** Erinnerungsmails enthalten denselben Link und verlängern die Frist nicht. 
+Nach Ablauf kann der Genehmiger über den Link nichts mehr einsehen oder entscheiden und bekommt zu dieser Einreichung keine E-Mails mehr, auch keine Erinnerungen.
+
+So verschicken Sie einen neuen Link, solange die Einreichung noch nicht entschieden ist:
+
+1. Öffnen Sie das Timesheet oder die Ausgaben-Einreichung in Ihrer Organisation.
+2. Öffnen Sie den Tab "Genehmiger".
+3. Klicken Sie auf **"E-Mails erneut versenden"** und bestätigen Sie die Rückfrage.
+
+Alle Genehmiger der Einreichung bekommen dann eine neue E-Mail. Genehmiger ohne Login erhalten darin einen neuen Link, der wieder 14 Tage gültig ist. Ihr bisheriger Link funktioniert nicht mehr.
 
 ### Vorteile
 
@@ -128,7 +142,7 @@ Der Genehmiger kann dann auf den Link klicken und das Timesheet einsehen, kommen
     Dritten mitgelesen werden können.
 
 !!! warning 
-    Das Timesheet steht, für eine begrenzte Zeit, öffentlich im Netz. Jeder der den Link zum Timesheet kennt, kann 
+    Das Timesheet steht, solange der Link gültig ist (14 Tage), öffentlich im Netz. Jeder der den Link zum Timesheet kennt, kann 
     das Timesheet einsehen. Das Timesheet ist natürlich nicht über Suchmaschinen auffindbar, aber wenn der Link 
     weitergegeben wird, dann kann das Timesheet auch von Dritten eingesehen, kommentiert, genehmigt oder abgelehnt werden.
     **Die Identität des Genehmigers ist in diesem Fall nicht durch Benutzername und Passwort geschützt.**

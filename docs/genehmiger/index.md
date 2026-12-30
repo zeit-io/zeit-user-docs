@@ -207,7 +207,7 @@ werden, bitten Sie die Organisation, die Wochentage anzupassen.
 
 ### Ich möchte kein Genehmiger sein. Wie kann ich austreten?
 
-Öffnen Sie "Einstellungen" und dann "Genehmigungsprozess". Klicken Sie beim jeweiligen Projekt auf "Austreten" und bestätigen Sie. Die Person, die Sie eingetragen hat, wird per E-Mail informiert. Rückgängig machen können Sie das nicht selbst, dafür muss die Organisation Sie neu hinzufügen.
+Öffnen Sie "Einstellungen" und dann "Genehmigungsprozess". Klicken Sie beim jeweiligen Projekt auf "Austreten" und bestätigen Sie. Danach haben Sie keinen Zugriff mehr auf das Projekt und bekommen dafür keine Genehmigungsanfragen und Erinnerungen mehr. Brauchen Sie Leistungsnachweise für Ihre Unterlagen, exportieren Sie sie vorher. Die Person, die Sie eingetragen hat, wird per E-Mail informiert. Rückgängig machen können Sie das nicht selbst, dafür muss die Organisation Sie neu hinzufügen.
 
 ### Kann ich nur einen Teil eines Timesheets oder einer Ausgaben-Einreichung genehmigen?
 
@@ -252,6 +252,10 @@ Haben Sie zusätzlich Rechte in der Organisation, öffnet der Link die Ansicht d
 ### Kann ich auch ohne ZEIT.IO Konto genehmigen?
 
 Ja, wenn die Organisation Sie als "Genehmiger ohne Login" einträgt. Dann entscheiden Sie direkt über den persönlichen Link in der E-Mail, haben aber keinen Genehmiger-Kontext und keine Übersicht. Geben Sie diesen Link nicht weiter, denn wer ihn kennt, kann an Ihrer Stelle entscheiden.
+
+### Mein Link ist abgelaufen. Was kann ich tun?
+
+Bitten Sie die Organisation, die E-Mail zur Genehmigung erneut zu senden, sie enthält einen neuen Link. Das geht, solange die Einreichung noch nicht entschieden ist. Betroffen sind nur "Genehmiger ohne Login": Ihr persönlicher Link gilt 14 Tage, und Erinnerungen verlängern ihn nicht. Danach bekommen Sie zu dieser Einreichung auch keine E-Mails mehr. Brauchen Sie einen Leistungsnachweis für Ihre Unterlagen, laden Sie ihn vorher herunter.
 
 ### Was mache ich, wenn ich im Urlaub bin?
 
@@ -312,7 +316,7 @@ ZEIT.IO selbst hilft unser Support unter [support@zeit.io](mailto:support@zeit.i
           "name": "Ich möchte kein Genehmiger sein. Wie kann ich austreten?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Öffnen Sie \"Einstellungen\" und dann \"Genehmigungsprozess\". Klicken Sie beim jeweiligen Projekt auf \"Austreten\" und bestätigen Sie. Die Person, die Sie eingetragen hat, wird per E-Mail informiert. Rückgängig machen können Sie das nicht selbst, dafür muss die Organisation Sie neu hinzufügen."
+            "text": "Öffnen Sie \"Einstellungen\" und dann \"Genehmigungsprozess\". Klicken Sie beim jeweiligen Projekt auf \"Austreten\" und bestätigen Sie. Danach haben Sie keinen Zugriff mehr auf das Projekt und bekommen dafür keine Genehmigungsanfragen und Erinnerungen mehr. Brauchen Sie Leistungsnachweise für Ihre Unterlagen, exportieren Sie sie vorher. Die Person, die Sie eingetragen hat, wird per E-Mail informiert. Rückgängig machen können Sie das nicht selbst, dafür muss die Organisation Sie neu hinzufügen."
           }
         },
         {
@@ -401,6 +405,14 @@ ZEIT.IO selbst hilft unser Support unter [support@zeit.io](mailto:support@zeit.i
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Ja, wenn die Organisation Sie als \"Genehmiger ohne Login\" einträgt. Dann entscheiden Sie direkt über den persönlichen Link in der E-Mail, haben aber keinen Genehmiger-Kontext und keine Übersicht. Geben Sie diesen Link nicht weiter, denn wer ihn kennt, kann an Ihrer Stelle entscheiden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mein Link ist abgelaufen. Was kann ich tun?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bitten Sie die Organisation, die E-Mail zur Genehmigung erneut zu senden, sie enthält einen neuen Link. Das geht, solange die Einreichung noch nicht entschieden ist. Betroffen sind nur \"Genehmiger ohne Login\": Ihr persönlicher Link gilt 14 Tage, und Erinnerungen verlängern ihn nicht. Danach bekommen Sie zu dieser Einreichung auch keine E-Mails mehr. Brauchen Sie einen Leistungsnachweis für Ihre Unterlagen, laden Sie ihn vorher herunter."
           }
         },
         {

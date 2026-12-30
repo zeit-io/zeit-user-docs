@@ -109,6 +109,20 @@ The email will then contain a unique link to the timesheet.
 In this case, the link is assigned to this specific approver and timesheet and will only be sent by ZEIT.IO to this approver!
 If two **approver without login** are registered in the project, then each approver will receive their own link to the timesheet.
 The approver can then click on the link and view, comment on, approve or reject the timesheet.
+This works the same way for submitted expenses.
+
+### How long is the link valid?
+
+**The link is valid for 14 days.** Reminder emails contain the same link and do not extend this period.
+Once it has expired, the approver can no longer view or decide anything via the link and gets no more emails about this submission, including reminders.
+
+To send a new link, as long as the submission has not been decided yet:
+
+1. Open the timesheet or the expense submission in your organisation.
+2. Open the "Approvers" tab.
+3. Click **"Resend emails"** and confirm the prompt.
+
+All approvers of the submission then get a new email. For approvers without login, it contains a new link that is valid for another 14 days. Their previous link no longer works.
 
 ### Advantages
 
@@ -127,7 +141,7 @@ The approver can then click on the link and view, comment on, approve or reject 
     Emails are sent unencrypted over the Internet by default. This means that emails can be read by third parties.
 
 !!! warning
-    The timesheet is publicly available on the Internet for a limited time. Anyone who knows the link to the timesheet can view the timesheet. The timesheet cannot be found via search engines, of course, but if the link is passed on, the timesheet can also be viewed, commented on, approved or rejected by third parties.
+    The timesheet is publicly available on the Internet as long as the link is valid (14 days). Anyone who knows the link to the timesheet can view the timesheet. The timesheet cannot be found via search engines, of course, but if the link is passed on, the timesheet can also be viewed, commented on, approved or rejected by third parties.
     **The identity of the approver is not protected by a user name and password in this case.**
 
 ## FAQs
