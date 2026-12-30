@@ -89,6 +89,7 @@ After registration, the user will then be added to the project as an approver.
 
 Users who work as approvers have their own context ("approval mode").
 In this context, approvers can view and approve all booked times, timesheets and expenses across all organizations for all projects where they are registered as approvers.
+A guide for the approvers themselves is available under [Approver context](../genehmiger/index.en.md).
 
 - The approver can view the booked project times here, even before a timesheet is submitted.
 - The approver can view approved and rejected timesheets/expenses here at any time and thus has a history.

@@ -87,6 +87,7 @@ Nach der Registrierung wird der Benutzer dann als Genehmiger zum Projekt hinzuge
 
 Benutzer, die als Genehmiger tätig sind, haben ihren eigenen Kontext ("Genehmiger Modus"). 
 In diesem Kontext können Genehmiger, organisationsübergreifend, zu allen Projekten wo sie als Genehmiger hinterlegt sind, alle gebuchten Zeiten, Timesheets und Ausgaben einsehen und genehmigen.
+Eine Anleitung für die Genehmiger selbst finden Sie unter [Genehmiger Kontext](../genehmiger/index.md).
 
 - Der Genehmiger kann hier, auch schon bevor ein Timesheet eingereicht wird, die gebuchten Projektzeiten einsehen.
 - Der Genehmiger kann hier jederzeit bereits genehmigte und abgelehnte Timesheets/Ausgaben einsehen und hat damit eine Historie.

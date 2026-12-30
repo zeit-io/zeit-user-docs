@@ -6,6 +6,8 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
+        <meta name="description" content="Added to a project as an approver? How to review, approve or decline timesheets and expenses in ZEIT.IO, and how to request corrections.">
+      
       
       
         <link rel="canonical" href="https://docs.zeit.io/genehmiger/index.en/">
@@ -25,7 +27,7 @@
     
     
       
-        <title>Common - ZEIT.IO Dokumentation</title>
+        <title>Approvers in ZEIT.IO: Approve Timesheets and Expenses - ZEIT.IO Dokumentation</title>
       
     
     
@@ -78,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#approver-context" class="md-skip">
+        <a href="#approvers-approving-timesheets-and-expenses" class="md-skip">
           Skip to content
         </a>
       
@@ -114,7 +116,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Common
+              Approvers in ZEIT.IO: Approve Timesheets and Expenses
             
           </span>
         </div>
@@ -799,6 +801,8 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
       
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
@@ -841,6 +845,8 @@
   
   
   
+    
+  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -849,10 +855,347 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#approver-context" class="md-nav__link">
+  <a href="#what-is-an-approver" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Approver context
+        What is an approver?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-is-the-approver-context" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is the approver context?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="What is the approver context?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-get-to-the-approver-context" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How to get to the approver context
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#which-permissions-do-you-have" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which permissions do you have?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getting-started" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Getting started
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#approve-a-timesheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Approve a timesheet
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#approve-expenses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Approve expenses
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#request-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Request changes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Request changes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#comment-or-decline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comment or decline?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-request-a-correction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How to request a correction
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-happens-after-you-decline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What happens after you decline?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-project-member-asks-you-for-a-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The project member asks you for a change
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#already-approved-but-something-is-wrong" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Already approved, but something is wrong
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-happens-after-approval" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What happens after approval?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#which-emails-do-you-get" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which emails do you get?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#faqs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FAQs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="FAQs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#i-dont-want-to-be-an-approver-how-can-i-resign" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        I don't want to be an approver. How can I resign?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#can-i-approve-only-part-of-a-timesheet-or-expense-submission" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Can I approve only part of a timesheet or expense submission?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#can-i-correct-times-or-amounts-myself" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Can I correct times or amounts myself?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#there-are-several-approvers-in-the-project-does-everyone-have-to-agree" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        There are several approvers in the project. Does everyone have to agree?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#i-declined-by-mistake-what-now" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        I declined by mistake. What now?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#who-can-see-my-comments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Who can see my comments?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-cant-i-find-a-declined-expense-anymore" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why can't I find a declined expense anymore?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-dont-i-see-any-times-or-any-expenses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why don't I see any times or any expenses?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-does-it-mean-when-a-signed-proof-of-performance-still-has-to-be-uploaded" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What does it mean when a signed proof of performance still has to be uploaded?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-does-it-say-forward-instead-of-approve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why does it say "Forward" instead of "Approve"?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-does-the-page-behind-the-email-link-look-different" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why does the page behind the email link look different?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#can-i-approve-without-a-zeitio-account" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Can I approve without a ZEIT.IO account?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-do-i-do-when-im-on-vacation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What do I do when I'm on vacation?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#any-questions-left" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Any questions left?
       
     </span>
   </a>
@@ -1504,6 +1847,8 @@
   
   
   
+    
+  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -1512,10 +1857,347 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#approver-context" class="md-nav__link">
+  <a href="#what-is-an-approver" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Approver context
+        What is an approver?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-is-the-approver-context" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is the approver context?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="What is the approver context?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-get-to-the-approver-context" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How to get to the approver context
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#which-permissions-do-you-have" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which permissions do you have?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getting-started" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Getting started
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#approve-a-timesheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Approve a timesheet
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#approve-expenses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Approve expenses
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#request-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Request changes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Request changes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#comment-or-decline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comment or decline?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-request-a-correction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How to request a correction
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-happens-after-you-decline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What happens after you decline?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-project-member-asks-you-for-a-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The project member asks you for a change
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#already-approved-but-something-is-wrong" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Already approved, but something is wrong
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-happens-after-approval" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What happens after approval?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#which-emails-do-you-get" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which emails do you get?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#faqs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FAQs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="FAQs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#i-dont-want-to-be-an-approver-how-can-i-resign" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        I don't want to be an approver. How can I resign?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#can-i-approve-only-part-of-a-timesheet-or-expense-submission" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Can I approve only part of a timesheet or expense submission?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#can-i-correct-times-or-amounts-myself" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Can I correct times or amounts myself?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#there-are-several-approvers-in-the-project-does-everyone-have-to-agree" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        There are several approvers in the project. Does everyone have to agree?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#i-declined-by-mistake-what-now" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        I declined by mistake. What now?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#who-can-see-my-comments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Who can see my comments?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-cant-i-find-a-declined-expense-anymore" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why can't I find a declined expense anymore?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-dont-i-see-any-times-or-any-expenses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why don't I see any times or any expenses?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-does-it-mean-when-a-signed-proof-of-performance-still-has-to-be-uploaded" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What does it mean when a signed proof of performance still has to be uploaded?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-does-it-say-forward-instead-of-approve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why does it say "Forward" instead of "Approve"?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-does-the-page-behind-the-email-link-look-different" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why does the page behind the email link look different?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#can-i-approve-without-a-zeitio-account" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Can I approve without a ZEIT.IO account?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-do-i-do-when-im-on-vacation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What do I do when I'm on vacation?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#any-questions-left" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Any questions left?
       
     </span>
   </a>
@@ -1539,19 +2221,491 @@
 
 
 
-  <h1>Common</h1>
-
 <ul>
 <li class="i18n-link i18n-link-found i18n-link-de"><a href="../../genehmiger/">Deutsch</a></li>
 </ul>
-<h2 id="approver-context">Approver context</h2>
-<p>.. coming soon </p>
+<h1 id="approvers-approving-timesheets-and-expenses">Approvers: approving timesheets and expenses</h1>
+<p>Did you receive an email saying that you were added to a project as an approver? Then from now on you review the times or expenses that
+project members submit in <a href="https://zeit.io/en/">ZEIT.IO</a>, and you approve or decline them. This page explains everything you need to know.</p>
+<p><strong>In short:</strong></p>
+<ul>
+<li><strong>Your task:</strong> You approve timesheets, expenses or both, depending on your permissions in the project.</li>
+<li><strong>No searching:</strong> When something is waiting for you, you get an email with a direct link.</li>
+<li><strong>Something is wrong?</strong> Decline with a short reason. Only then can the project member correct it and submit it again.</li>
+<li><strong>Free of charge:</strong> ZEIT.IO costs you nothing as an approver.</li>
+</ul>
+<p><img alt="The process in four steps: a project member submits, you get an email, review the details and approve or decline." src="../../img/context-approver/approval-process-en.svg" /></p>
+<h2 id="what-is-an-approver">What is an approver?</h2>
+<p><strong>An approver is a person who reviews and approves submitted times and/or expenses in a project.</strong> This can be the project manager,
+someone from accounting or a contact person at the customer, for example. You are added by the organisation that manages the project
+in ZEIT.IO.</p>
+<p>You will come across these terms:</p>
+<table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Time record</strong></td>
+<td>A single entry, for example "3 March, 9:00 to 12:30, wrote the concept"</td>
+</tr>
+<tr>
+<td><strong>Timesheet</strong></td>
+<td>Several time records of a period, submitted together for approval. Also called proof of performance.</td>
+</tr>
+<tr>
+<td><strong>Expense submission</strong></td>
+<td>One or more expenses (such as travel costs) with receipts, submitted together</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-is-the-approver-context">What is the approver context?</h2>
+<p><strong>The approver context is your own area in ZEIT.IO. It shows all projects in which you are an approver, even if they belong to
+different organisations.</strong> In the app it is called "Approver mode". The main menu has five items:</p>
+<table>
+<thead>
+<tr>
+<th>Menu item</th>
+<th>What you find there</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Projects</strong></td>
+<td>Your current projects with period and hour budget. The details also show the contact person and other approvers.</td>
+</tr>
+<tr>
+<td><strong>Times</strong></td>
+<td>All recorded times, including those not submitted yet. You can filter and export them as CSV, but not change anything.</td>
+</tr>
+<tr>
+<td><strong>Timesheets</strong></td>
+<td>All submitted timesheets with the status "pending", "approved" or "rejected". <strong>This is where you approve times.</strong></td>
+</tr>
+<tr>
+<td><strong>Expenses</strong></td>
+<td>Pending and approved expense submissions. <strong>This is where you approve expenses.</strong></td>
+</tr>
+<tr>
+<td><strong>Settings</strong></td>
+<td>Language, password, two-factor authentication and, under "Approval process", your roles and permissions</td>
+</tr>
+</tbody>
+</table>
+<h3 id="how-to-get-to-the-approver-context">How to get to the approver context</h3>
+<ul>
+<li><strong>You are only an approver:</strong> You land there automatically after signing in.</li>
+<li><strong>You also use ZEIT.IO in another role,</strong> for example as a freelancer or employee: click <strong>"Context"</strong> in the main menu and select
+  <strong>"Approver mode"</strong>.</li>
+</ul>
+<p><img alt="The &quot;Context&quot; menu in ZEIT.IO (German version) with the entry for the approver mode" src="../../img/context-switch-example.png" width="50%" /></p>
+<h2 id="which-permissions-do-you-have">Which permissions do you have?</h2>
+<p><strong>For each project, the organisation decides whether you approve timesheets, expenses or both.</strong> This also determines what you see:</p>
+<table>
+<thead>
+<tr>
+<th>Your permission in the project</th>
+<th>What you see</th>
+<th>What you decide on</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Timesheets</strong></td>
+<td>Project, recorded times, timesheets</td>
+<td>Timesheets</td>
+</tr>
+<tr>
+<td><strong>Expenses</strong></td>
+<td>Project, submitted expenses with receipts</td>
+<td>Expense submissions</td>
+</tr>
+<tr>
+<td><strong>Both</strong></td>
+<td>All of the above</td>
+<td>Timesheets and expense submissions</td>
+</tr>
+</tbody>
+</table>
+<p>You find your permissions under <strong>"Settings" → "Approval process"</strong>. A green check mark in the "Timesheets" or "Expenses" column means
+that you may approve there. If a permission is missing, only the organisation can change it.</p>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p>As an approver, you do not see the hourly rates or the purchase and sales prices of the project members.</p>
+</div>
+<h2 id="getting-started">Getting started</h2>
+<p><strong>You already have a ZEIT.IO account?</strong> Then you are ready to go and don't have to confirm anything. If something is already waiting for
+approval in the project, you get separate emails for it right away.</p>
+<p><strong>You don't have an account yet?</strong> Then you received an invitation:</p>
+<ol>
+<li>Click <strong>"Accept the invitation and sign up for free"</strong> in the email.</li>
+<li>Sign up with the email address the invitation was sent to. Only then can ZEIT.IO find your projects.</li>
+<li>Confirm your email address using the link you receive afterwards.</li>
+<li>Set your language, time zone and date format. After that you see your projects.</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>Your approval can trigger billing. Protect your account with two-factor authentication, which you find under "Settings".</p>
+</div>
+<h2 id="approve-a-timesheet">Approve a timesheet</h2>
+<ol>
+<li><strong>Open:</strong> Click the link in the email "Timesheet of …". Or open "Timesheets", filter by the status "pending" and click the eye icon.</li>
+<li><strong>Review:</strong> You see the person, project, performance period, total hours and all time records. If a file was uploaded, such as a signed
+   proof of performance, you can download it.</li>
+<li><strong>Decide:</strong> You can write a comment at the end of the page. Click <strong>"Approve"</strong> or <strong>"Decline"</strong> and confirm the prompt.</li>
+</ol>
+<p><strong>What to look for:</strong></p>
+<ul>
+<li>Are the period and the project correct?</li>
+<li>Are the hours plausible? Is a day missing or recorded twice?</li>
+<li>Is the description of the work clear?</li>
+<li>Do you see the note "The project is overbooked!"? Then the budget is exceeded. It is best to clarify this before you approve.</li>
+</ul>
+<p>You can export the timesheet as PDF or CSV for your records.</p>
+<h2 id="approve-expenses">Approve expenses</h2>
+<ol>
+<li><strong>Open:</strong> Click the link in the email "New expense is waiting for approval". Or open "Expenses" and filter by the status
+   "approval pending".</li>
+<li><strong>Review:</strong> You see all items with date, category, description, net, tax and gross. Click the eye icon next to an item to view
+   the receipt.</li>
+<li><strong>Decide:</strong> Go back to the submission. At the end of the page, click <strong>"Approve"</strong> or <strong>"Decline"</strong> and confirm the prompt.</li>
+</ol>
+<p><strong>What to look for:</strong></p>
+<ul>
+<li>Is there a legible receipt for every item?</li>
+<li>Do date, amount, currency and tax rate match the receipt?</li>
+<li>Does the expense belong to the project, and was it agreed?</li>
+<li>Is the expense budget of the project sufficient?</li>
+</ul>
+<h2 id="request-changes">Request changes</h2>
+<p><strong>If you want changes to a timesheet or to expenses, decline the submission and give a reason.</strong> Submitted times and expenses are locked.
+Only your rejection releases them for editing. You cannot correct anything yourself, this is always done by the project member.</p>
+<h3 id="comment-or-decline">Comment or decline?</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Comment</strong></th>
+<th><strong>Decline</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>When?</strong></td>
+<td>You have a question</td>
+<td>Something has to be corrected</td>
+</tr>
+<tr>
+<td><strong>Status</strong></td>
+<td>Stays pending</td>
+<td>Becomes declined</td>
+</tr>
+<tr>
+<td><strong>Can the project member edit?</strong></td>
+<td>No, still locked</td>
+<td>Yes, released again</td>
+</tr>
+<tr>
+<td><strong>What do you do next?</strong></td>
+<td>Read the answer, then decide</td>
+<td>Review the new submission</td>
+</tr>
+</tbody>
+</table>
+<h3 id="how-to-request-a-correction">How to request a correction</h3>
+<ol>
+<li>Open the timesheet or the expense submission.</li>
+<li>Write into the comment field what exactly should be changed.</li>
+<li>Click <strong>"Decline"</strong> and confirm the prompt.</li>
+<li>The project member gets an email, finds your reason on the submission, makes the correction and submits again.</li>
+<li>Review the new submission as usual.</li>
+</ol>
+<p>A good reason names the entry and the change you want:</p>
+<blockquote>
+<p>"10 hours are recorded for 12 March, but we agreed on 8. Please correct and submit again."</p>
+<p>"The receipt for the hotel bill of 5 May is missing. Please upload it and submit again."</p>
+</blockquote>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p>Write the reason into the comment field <strong>before</strong> you click "Decline". Without a reason, the project member doesn't know what
+to change. If you forgot it, open the submission again using the link in the email and write a comment. The project member is then
+informed by email.</p>
+</div>
+<h3 id="what-happens-after-you-decline">What happens after you decline?</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Timesheet</strong></th>
+<th><strong>Expenses</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Declined submission</strong></td>
+<td>Stays in your list with the status "rejected"</td>
+<td>Becomes a draft again and disappears from your list</td>
+</tr>
+<tr>
+<td><strong>After the correction</strong></td>
+<td>You get a new timesheet</td>
+<td>The same submission shows up in your list again, with the previous comments</td>
+</tr>
+</tbody>
+</table>
+<h3 id="the-project-member-asks-you-for-a-change">The project member asks you for a change</h3>
+<p>Sometimes the project member notices the mistake. What to do depends on the status:</p>
+<ul>
+<li><strong>Timesheet, not approved yet:</strong> The project member can delete the timesheet, correct the times and submit again. Or you decline it.</li>
+<li><strong>Expenses, not approved yet:</strong> Decline the submission. After that, the project member can edit it.</li>
+<li><strong>Already approved:</strong> Then only a cancellation by the organisation helps, see the next section.</li>
+</ul>
+<h3 id="already-approved-but-something-is-wrong">Already approved, but something is wrong</h3>
+<p><strong>You cannot withdraw an approval yourself in the approver context.</strong> Contact the organisation that manages the project. An authorised
+person can cancel the submission there. Then:</p>
+<ul>
+<li>The approval is reversed, and the project member can make corrections again.</li>
+<li>Related outgoing invoices and credit notes are cancelled as well.</li>
+<li>The project member and all approvers get an email with the reason.</li>
+</ul>
+<p>So get in touch as soon as possible, before any payment is made.</p>
+<h2 id="what-happens-after-approval">What happens after approval?</h2>
+<p><strong>The project member gets an email, and the approved times or expenses can be billed.</strong> Depending on the project settings, this happens
+automatically:</p>
+<ul>
+<li><strong>Credit note:</strong> If the project member takes part in the <a href="../../freiberufler/gutschriftverfahren.en/">credit note procedure</a>, the credit
+  note is created automatically.</li>
+<li><strong>Outgoing invoice:</strong> If automatic invoicing is active, an invoice goes to the customer of the project.</li>
+</ul>
+<p>On a timesheet, the section "What happens after approval?" right below the buttons tells you what is triggered in your case.</p>
+<h2 id="which-emails-do-you-get">Which emails do you get?</h2>
+<table>
+<thead>
+<tr>
+<th>Occasion</th>
+<th>When?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>New timesheet</strong></td>
+<td>Immediately after submission</td>
+</tr>
+<tr>
+<td><strong>New expenses</strong></td>
+<td>Immediately if the day is one of your reminder days, otherwise on the next reminder day</td>
+</tr>
+<tr>
+<td><strong>Reminder</strong></td>
+<td>On each of your reminder days, as long as something is pending</td>
+</tr>
+<tr>
+<td><strong>New comment</strong></td>
+<td>When someone else comments on a submission</td>
+</tr>
+<tr>
+<td><strong>Cancellation</strong></td>
+<td>When the organisation cancels an approved submission</td>
+</tr>
+</tbody>
+</table>
+<p>The organisation sets your reminder days for each project. Monday to Friday is common. If you want fewer reminders, ask the organisation
+to adjust the weekdays.</p>
+<h2 id="faqs">FAQs</h2>
+<h3 id="i-dont-want-to-be-an-approver-how-can-i-resign">I don't want to be an approver. How can I resign?</h3>
+<p>Open "Settings" and then "Approval process". Click "Resign" next to the project and confirm. The person who added you is informed by email. You cannot undo this yourself, the organisation would have to add you again.</p>
+<h3 id="can-i-approve-only-part-of-a-timesheet-or-expense-submission">Can I approve only part of a timesheet or expense submission?</h3>
+<p>No, you always decide on the whole submission. If only one entry is wrong, decline with a reason. The project member corrects the entry and submits everything again.</p>
+<h3 id="can-i-correct-times-or-amounts-myself">Can I correct times or amounts myself?</h3>
+<p>No. Only the project member who submitted the times or expenses can change them. This keeps it traceable who recorded something and who approved it.</p>
+<h3 id="there-are-several-approvers-in-the-project-does-everyone-have-to-agree">There are several approvers in the project. Does everyone have to agree?</h3>
+<p>No, one decision is enough. As soon as one approver has approved or declined, the submission is decided for everyone.</p>
+<h3 id="i-declined-by-mistake-what-now">I declined by mistake. What now?</h3>
+<p>You cannot withdraw a rejection in the approver context. Ask the project member to submit again without changes, and then approve the new submission.</p>
+<h3 id="who-can-see-my-comments">Who can see my comments?</h3>
+<p>The project member, the other approvers and authorised people in the organisation. So don't write anything confidential.</p>
+<h3 id="why-cant-i-find-a-declined-expense-anymore">Why can't I find a declined expense anymore?</h3>
+<p>Because declined expenses become drafts of the project member again, and you don't see drafts. Once the expense has been corrected and resubmitted, it shows up in your list again.</p>
+<h3 id="why-dont-i-see-any-times-or-any-expenses">Why don't I see any times or any expenses?</h3>
+<p>Usually you don't have the permission. Check under "Settings" and "Approval process" whether there is a check mark for the project. If not, contact the organisation. If you do have the permission, check the filters, or nothing has been recorded or submitted yet.</p>
+<h3 id="what-does-it-mean-when-a-signed-proof-of-performance-still-has-to-be-uploaded">What does it mean when a signed proof of performance still has to be uploaded?</h3>
+<p>In this project, every timesheet needs a signed document, and it is still missing. Wait before you approve. The timesheet is complete once the project member has uploaded the file.</p>
+<h3 id="why-does-it-say-forward-instead-of-approve">Why does it say "Forward" instead of "Approve"?</h3>
+<p>For some expenses, a parent organisation decides, for example your client's client. You review the expenses and pass them on with "Forward". If something is wrong, you can decline before forwarding.</p>
+<h3 id="why-does-the-page-behind-the-email-link-look-different">Why does the page behind the email link look different?</h3>
+<p>If you also have permissions in the organisation, the link opens the organisation's view instead of the approver context. You can switch to the approver context via "Context" and "Approver mode".</p>
+<h3 id="can-i-approve-without-a-zeitio-account">Can I approve without a ZEIT.IO account?</h3>
+<p>Yes, if the organisation adds you as an "Approver without login". You then decide directly via the personal link in the email, but you have no approver context and no overview. Don't share this link, because anyone who knows it can decide in your place.</p>
+<h3 id="what-do-i-do-when-im-on-vacation">What do I do when I'm on vacation?</h3>
+<p>Ask the organisation to add a second approver in good time. Don't share your login details, because every decision is saved under your name.</p>
+<h2 id="any-questions-left">Any questions left?</h2>
+<p>The organisation that added you answers questions about the project, your permissions and the reminder days. For questions about ZEIT.IO
+itself, contact our support at <a href="mailto:support@zeit.io">support@zeit.io</a>.</p>
+<p><strong>More on this topic:</strong> <a href="../../organisationen/genehmiger.en/">Managing approvers in a project</a> (for organisations) and
+<a href="../../freiberufler/genehmigungsverfahren.en/">Approval procedure</a> (for freelancers).</p>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Approvers: approving timesheets and expenses",
+      "description": "Added to a project as an approver? How to review, approve or decline timesheets and expenses in ZEIT.IO, and how to request corrections.",
+      "inLanguage": "en",
+      "url": "https://docs.zeit.io/genehmiger/index.en/",
+      "mainEntityOfPage": "https://docs.zeit.io/genehmiger/index.en/",
+      "image": "https://docs.zeit.io/img/context-approver/approval-process-en.svg",
+      "author": {
+        "@type": "Organization",
+        "name": "ZEIT.IO",
+        "url": "https://zeit.io"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ZEIT.IO",
+        "url": "https://zeit.io"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Approver"
+        },
+        {
+          "@type": "Thing",
+          "name": "Timesheet approval"
+        },
+        {
+          "@type": "Thing",
+          "name": "Expense approval"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "url": "https://docs.zeit.io/genehmiger/index.en/",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "I don't want to be an approver. How can I resign?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open \"Settings\" and then \"Approval process\". Click \"Resign\" next to the project and confirm. The person who added you is informed by email. You cannot undo this yourself, the organisation would have to add you again."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I approve only part of a timesheet or expense submission?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, you always decide on the whole submission. If only one entry is wrong, decline with a reason. The project member corrects the entry and submits everything again."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I correct times or amounts myself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Only the project member who submitted the times or expenses can change them. This keeps it traceable who recorded something and who approved it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "There are several approvers in the project. Does everyone have to agree?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, one decision is enough. As soon as one approver has approved or declined, the submission is decided for everyone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I declined by mistake. What now?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You cannot withdraw a rejection in the approver context. Ask the project member to submit again without changes, and then approve the new submission."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who can see my comments?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The project member, the other approvers and authorised people in the organisation. So don't write anything confidential."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why can't I find a declined expense anymore?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because declined expenses become drafts of the project member again, and you don't see drafts. Once the expense has been corrected and resubmitted, it shows up in your list again."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why don't I see any times or any expenses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually you don't have the permission. Check under \"Settings\" and \"Approval process\" whether there is a check mark for the project. If not, contact the organisation. If you do have the permission, check the filters, or nothing has been recorded or submitted yet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does it mean when a signed proof of performance still has to be uploaded?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In this project, every timesheet needs a signed document, and it is still missing. Wait before you approve. The timesheet is complete once the project member has uploaded the file."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does it say \"Forward\" instead of \"Approve\"?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For some expenses, a parent organisation decides, for example your client's client. You review the expenses and pass them on with \"Forward\". If something is wrong, you can decline before forwarding."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the page behind the email link look different?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you also have permissions in the organisation, the link opens the organisation's view instead of the approver context. You can switch to the approver context via \"Context\" and \"Approver mode\"."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I approve without a ZEIT.IO account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if the organisation adds you as an \"Approver without login\". You then decide directly via the personal link in the email, but you have no approver context and no overview. Don't share this link, because anyone who knows it can decide in your place."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do I do when I'm on vacation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ask the organisation to add a second approver in good time. Don't share your login details, because every decision is saved under your name."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 
 
 
 
 
 
+
+  
+  
 
 
 
