@@ -1,0 +1,2673 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Invoice damage cases from CombiPlus and CombiNext in ZEIT.IO: activate the integration, import your fee table and verify how the expert fee is calculated.">
+      
+      
+      
+        <link rel="canonical" href="https://docs.zeit.io/integrations/combisystems.en/">
+      
+      
+        <link rel="prev" href="../microsoft.en/">
+      
+      
+        <link rel="next" href="../chrome.en/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+    
+    
+      
+        <title>CombiSystems integration for CombiPlus and CombiNext - ZEIT.IO Dokumentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#combisystems-integration-for-combiplus-and-combinext" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="ZEIT.IO Dokumentation" class="md-header__button md-logo" aria-label="ZEIT.IO Dokumentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            ZEIT.IO Dokumentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              CombiSystems integration for CombiPlus and CombiNext
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="green" data-md-color-accent="green"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="green" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="ZEIT.IO Dokumentation" class="md-nav__button md-logo" aria-label="ZEIT.IO Dokumentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    ZEIT.IO Dokumentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Common
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Common
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../index.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Employee context
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Employee context
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mitarbeiter/index.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Common
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mitarbeiter/zeiterfassung.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Time tracking
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mitarbeiter/urlaube.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vacations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Freelancer context
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Freelancer context
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../freiberufler/index.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../freiberufler/onboarding.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Onboarding
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../freiberufler/gutschriftverfahren.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Credit note procedure
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../freiberufler/projekte.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Projects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../freiberufler/zeiterfassung.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Time tracking
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../freiberufler/ausgaben.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Expenses
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../freiberufler/genehmigungsverfahren.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Approval procedure
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../freiberufler/leistungsnachweise.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proof of performance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Approver context
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Approver context
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../genehmiger/index.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Common
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Organisations context
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Organisations context
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../organisationen/index.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Common
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../organisationen/projekte.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Projects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../organisationen/genehmiger.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Approver
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../organisationen/mitarbeiter_vertraege.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Employee contracts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../organisationen/urlaube.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vacations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../organisationen/kunden.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Customers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../organisationen/auto-invoicing.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Auto-invoicing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../organisationen/rechnungsausgang.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Outgoing invoices
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../organisationen/rechnungsartikel.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Invoice items
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../organisationen/honorartabellen.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fee tables
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../organisationen/orga-einstellungen.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Organisation settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Integrations
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Integrations
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Common
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../google.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Google
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../microsoft.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Microsoft
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CombiSystems
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CombiSystems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#supported-combisystems-products" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Supported CombiSystems products
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#activate-the-integration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Activate the integration
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Activate the integration">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#activate-it-in-combiplus-or-combinext" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Activate it in CombiPlus or CombiNext
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#activate-it-in-zeitio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Activate it in ZEIT.IO
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#permissions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Permissions
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#invoice-a-damage-case" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Invoice a damage case
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fee-table-honorartabelle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fee table (Honorartabelle)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Fee table (Honorartabelle)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#change-single-entries" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Change single entries
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#import-a-fee-table-via-csv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Import a fee table via CSV
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update-an-existing-fee-table-via-csv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Update an existing fee table via CSV
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#which-fee-table-is-used" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which fee table is used?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-the-fee-is-calculated" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How the fee is calculated
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="How the fee is calculated">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-determine-the-case-value" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: Determine the case value
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-find-the-entry-in-the-fee-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: Find the entry in the fee table
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-read-the-fee" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: Read the fee
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#where-do-i-find-the-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where do I find the values?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fee-without-a-fee-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fee without a fee table
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#error-messages-when-loading-a-damage-case" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Error messages when loading a damage case
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#frequently-asked-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frequently asked questions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Frequently asked questions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#which-combisystems-products-support-the-integration-with-zeitio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which CombiSystems products support the integration with ZEIT.IO?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#do-i-have-to-activate-the-integration-in-combiplus-or-combinext" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Do I have to activate the integration in CombiPlus or CombiNext?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-is-the-fee-on-the-invoice-calculated" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How is the fee on the invoice calculated?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-do-i-update-a-fee-table-via-csv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How do I update a fee table via CSV?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-is-the-line-item-honorar-missing-on-the-invoice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why is the line item "Honorar" missing on the invoice?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#is-the-invoice-transmitted-to-combisystems-automatically" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Is the invoice transmitted to CombiSystems automatically?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chrome.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chrome-Extension
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../firefox.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Firefox-AddOn
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../edge.en/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Edge-AddOn
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#supported-combisystems-products" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Supported CombiSystems products
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#activate-the-integration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Activate the integration
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Activate the integration">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#activate-it-in-combiplus-or-combinext" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Activate it in CombiPlus or CombiNext
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#activate-it-in-zeitio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Activate it in ZEIT.IO
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#permissions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Permissions
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#invoice-a-damage-case" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Invoice a damage case
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fee-table-honorartabelle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fee table (Honorartabelle)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Fee table (Honorartabelle)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#change-single-entries" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Change single entries
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#import-a-fee-table-via-csv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Import a fee table via CSV
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update-an-existing-fee-table-via-csv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Update an existing fee table via CSV
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#which-fee-table-is-used" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which fee table is used?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-the-fee-is-calculated" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How the fee is calculated
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="How the fee is calculated">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-determine-the-case-value" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: Determine the case value
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-find-the-entry-in-the-fee-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: Find the entry in the fee table
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-read-the-fee" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: Read the fee
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#where-do-i-find-the-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where do I find the values?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fee-without-a-fee-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fee without a fee table
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#error-messages-when-loading-a-damage-case" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Error messages when loading a damage case
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#frequently-asked-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frequently asked questions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Frequently asked questions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#which-combisystems-products-support-the-integration-with-zeitio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which CombiSystems products support the integration with ZEIT.IO?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#do-i-have-to-activate-the-integration-in-combiplus-or-combinext" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Do I have to activate the integration in CombiPlus or CombiNext?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-is-the-fee-on-the-invoice-calculated" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How is the fee on the invoice calculated?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-do-i-update-a-fee-table-via-csv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How do I update a fee table via CSV?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-is-the-line-item-honorar-missing-on-the-invoice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why is the line item "Honorar" missing on the invoice?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#is-the-invoice-transmitted-to-combisystems-automatically" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Is the invoice transmitted to CombiSystems automatically?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<ul>
+<li class="i18n-link i18n-link-found i18n-link-de"><a href="../../integrations/combisystems/">Deutsch</a></li>
+</ul>
+<h1 id="combisystems-integration-for-combiplus-and-combinext">CombiSystems integration for CombiPlus and CombiNext</h1>
+<p>With the CombiSystems integration, motor vehicle expert offices invoice their damage cases from <strong>CombiPlus</strong> and <strong>CombiNext</strong> directly in ZEIT.IO.
+The integration has to be activated on both sides: in CombiPlus or CombiNext <strong>and</strong> in ZEIT.IO.</p>
+<p>This is what the integration does for you:</p>
+<ul>
+<li>ZEIT.IO loads the case data and the invoice contact from CombiSystems.</li>
+<li>The expert fee is determined from a fee table ("Honorartabelle").</li>
+<li>The finalized invoice is automatically transmitted back to CombiSystems.</li>
+</ul>
+<h2 id="supported-combisystems-products">Supported CombiSystems products</h2>
+<p>CombiSystems is a vendor of software for motor vehicle expert offices.
+The two online products support the integration with ZEIT.IO, the old desktop version does not:</p>
+<table>
+<thead>
+<tr>
+<th>CombiSystems product</th>
+<th>Type</th>
+<th>Integration with ZEIT.IO</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CombiNext</td>
+<td>Online, the newer product</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>CombiPlus</td>
+<td>Online</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Old desktop version</td>
+<td>Desktop</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<h2 id="activate-the-integration">Activate the integration</h2>
+<p>The integration is not active automatically. You have to activate it in your CombiSystems product as well as in ZEIT.IO.</p>
+<h3 id="activate-it-in-combiplus-or-combinext">Activate it in CombiPlus or CombiNext</h3>
+<p>Activate the ZEIT.IO integration in the product you work with. This is required in both CombiPlus and CombiNext.
+If you cannot find the setting, please contact CombiSystems.</p>
+<h3 id="activate-it-in-zeitio">Activate it in ZEIT.IO</h3>
+<p>To activate the integration you need admin permissions in your organisation, as well as the client ID and the customer ID
+under which your organisation is registered at CombiSystems.</p>
+<ol>
+<li>Open the settings of your organisation and click on "AddOns".</li>
+<li>Click on "Configure" in the "CombiSystems" box.</li>
+<li>Enter the <strong>Client ID</strong> and the <strong>Customer ID</strong>.</li>
+<li>Switch on "Activate the integration with CombiSystems".</li>
+<li>Click on "Update".</li>
+</ol>
+<p>If you come to ZEIT.IO through a link from CombiPlus or CombiNext, both IDs are already filled in.
+In this case check the values and click on "Update".</p>
+<p>The following settings are optional:</p>
+<ul>
+<li><strong>Add another client</strong>: You can add up to 5 additional pairs of client ID and customer ID.
+  ZEIT.IO looks for a damage case at the first client and then at the additional ones.</li>
+<li><strong>API URL</strong> and <strong>API key</strong>: Only fill in these fields if your organisation uses its own CombiSystems instance.
+  Both fields always have to be given together.</li>
+</ul>
+<p>On activation, ZEIT.IO automatically creates the product item "Bilder" (images) and, if your organisation has no fee table yet,
+the fee table "Default".</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Is the menu item "Damage cases" missing in the main menu? Then activate it in the settings of your organisation
+under "Main menu". Your bank details also have to be stored in the settings before you can create invoices.</p>
+</div>
+<h3 id="permissions">Permissions</h3>
+<p>Admins are allowed to do everything. You can grant these permissions individually to all other members of the organisation:</p>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Required permission</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Configure the integration</td>
+<td>Admin</td>
+</tr>
+<tr>
+<td>View / edit damage cases</td>
+<td>Read / write for damage cases</td>
+</tr>
+<tr>
+<td>View / edit and import fee tables</td>
+<td>Read / write for fee tables</td>
+</tr>
+<tr>
+<td>Create an invoice for a damage case</td>
+<td>Write for outgoing invoices</td>
+</tr>
+</tbody>
+</table>
+<h2 id="invoice-a-damage-case">Invoice a damage case</h2>
+<ol>
+<li>Open the damage case through the link from CombiPlus or CombiNext, or click on "Invoice" next to the case
+   under "Damage cases" in ZEIT.IO. ZEIT.IO then loads the current case data from CombiSystems.</li>
+<li>Check the customer and the invoice recipient. If the customer does not exist yet, ZEIT.IO creates it automatically
+   from the invoice contact in CombiSystems.</li>
+<li>Select the <strong>fee table</strong> and the report type: <strong>Report with EDV</strong> or <strong>Report without EDV</strong>.
+   EDV stands for electronic data processing.</li>
+<li>Click on "Create invoice". ZEIT.IO creates a draft invoice which you can still edit.</li>
+<li>Finalize the invoice. ZEIT.IO then automatically transmits the invoice number, the amounts and the invoice document
+   to CombiSystems.</li>
+</ol>
+<p>The draft invoice contains these line items:</p>
+<ul>
+<li><strong>Honorar</strong>: The expert fee, see <a href="#how-the-fee-is-calculated">How the fee is calculated</a>.</li>
+<li><strong>Bilder</strong>: The number of images in the damage case, multiplied by the price of the product item "Bilder".
+  The default is 2.00 € net per image. You can change the price in the <a href="../../organisationen/rechnungsartikel.en/">invoice items</a>.</li>
+</ul>
+<p>The case number, damage number, license plate and the insurance numbers are put on the invoice as well.</p>
+<p>Only one invoice per damage case is possible. If you cancel the invoice, you can invoice the case again.
+If the transmission to CombiSystems failed, you can repeat it with "Send to CombiSystems" in the action menu of the invoice.</p>
+<h2 id="fee-table-honorartabelle">Fee table (Honorartabelle)</h2>
+<p>The fee table defines which fee is charged for which amount of damage.
+You find the fee tables in the main menu under "Accounting" in the section "Master data &amp; bank".
+Each entry consists of an <strong>assessment basis</strong>, which is the upper limit of the case value, and the corresponding fees.
+All entries with the same name together form one table.
+The individual fields are described on the page <a href="../../organisationen/honorartabellen.en/">Fee tables</a>.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The automatically created fee table "Default" is prefilled with values from ZEIT.IO.
+Check them and adjust them to your own fees before you finalize the first invoice.</p>
+</div>
+<h3 id="change-single-entries">Change single entries</h3>
+<ul>
+<li>Click on the name or the pencil icon of an entry in the list to edit it.</li>
+<li>With "Add new entry" you add another assessment basis.</li>
+<li>With "Delete selected" you delete all entries you have ticked in the list.</li>
+</ul>
+<p>Changes apply to all invoices you create afterwards. Existing invoices and drafts remain unchanged.</p>
+<h3 id="import-a-fee-table-via-csv">Import a fee table via CSV</h3>
+<p>The import format is the export format. So the easiest way is to use an export as a template:</p>
+<ol>
+<li>Click on "CSV Export" below the list of fee tables. The currently filtered entries are exported.</li>
+<li>Edit the file in a spreadsheet, e.g. in Excel or LibreOffice.</li>
+<li>Save the file as CSV with semicolons as separators and UTF-8 encoding.</li>
+<li>Click on "Import CSV", choose the file and click on "Import CSV" again.</li>
+</ol>
+<p>A CSV file looks like this, for example:</p>
+<div class="highlight"><pre><span></span><code>Fee table;Assessment basis;Report with EDV;Report without EDV;Damage report / forecast;Created at;Updated at
+Table 2027;2,000.00;410.00;492.00;0.00;;
+Table 2027;2,250.00;430.00;516.00;0.00;;
+</code></pre></div>
+<p>Please note:</p>
+<ul>
+<li>The header line must remain unchanged. ZEIT.IO uses it to detect whether the numbers are written in the
+  English (<code>2,000.00</code>) or in the German format (<code>2.000,00</code>).</li>
+<li>Every line must contain all 7 columns. "Created at" and "Updated at" are not evaluated and may be empty.</li>
+<li>Amounts are written without a currency symbol.</li>
+<li>The name of the fee table must not contain a semicolon.</li>
+</ul>
+<h3 id="update-an-existing-fee-table-via-csv">Update an existing fee table via CSV</h3>
+<p>The import only creates <strong>new</strong> entries. If a fee table already has an entry with the same assessment basis,
+the line is reported as an error and the existing entry is <strong>not</strong> overwritten.
+There are two ways to change many fees at once:</p>
+<ul>
+<li><strong>Create a new table (recommended)</strong>: Use a new name in the CSV file, e.g. "Table 2027", and import it.
+  Then assign the new table to your customers. This way the old table is kept for verifying older invoices.</li>
+<li><strong>Replace entries</strong>: First export the table as a backup. Then delete the old entries
+  and import the changed file with the same name. The assignment to the customers is kept.</li>
+</ul>
+<h3 id="which-fee-table-is-used">Which fee table is used?</h3>
+<p>A fee table is preselected when you create the invoice. You can always select another one there.
+The preselection is determined in this order:</p>
+<ol>
+<li>the fee table stored on the damage case</li>
+<li>the fee table in the master data of the customer</li>
+<li>the "Fee table for new customers" in the settings of your organisation</li>
+</ol>
+<p>If no fee table but an expert fee is already stored on the damage case, no table is preselected.</p>
+<p>You change the "Fee table for new customers" in the settings under "Fee table".
+This menu item and the field "Fee table" in the master data of the customer are only shown if the industry is set to "Motor vehicle expert office".</p>
+<h2 id="how-the-fee-is-calculated">How the fee is calculated</h2>
+<p>With the following steps you can reproduce the line item "Honorar" of every invoice.</p>
+<h3 id="step-1-determine-the-case-value">Step 1: Determine the case value</h3>
+<p>ZEIT.IO compares two values of the damage case:</p>
+<ul>
+<li><strong>Repair effort</strong> = repair cost net + depreciation</li>
+<li><strong>Replacement value gross</strong></li>
+</ul>
+<p>The <strong>higher</strong> of the two values is the case value. The salvage value is irrelevant,
+and deductions, e.g. due to previous damages, are not taken into account.</p>
+<h3 id="step-2-find-the-entry-in-the-fee-table">Step 2: Find the entry in the fee table</h3>
+<p>The entry with the smallest assessment basis that is <strong>greater than or equal to</strong> the case value applies.
+So the value is always rounded up to the next step, there is no interpolation between two steps.
+If the case value is above the highest assessment basis, the entry with the highest assessment basis applies.</p>
+<h3 id="step-3-read-the-fee">Step 3: Read the fee</h3>
+<p>Which column applies depends on the selection made when the invoice was created:</p>
+<ul>
+<li><strong>Report with EDV</strong>: The amount in the column "Report with EDV" applies.</li>
+<li><strong>Report without EDV</strong>: The amount in the column "Report without EDV" applies.</li>
+</ul>
+<p>This amount is the net amount of the line item "Honorar", with the quantity 1. VAT is added on top.
+The column "Damage report / forecast" is currently not used for the invoice.</p>
+<h3 id="examples">Examples</h3>
+<p>The fee table contains, among others, these three entries:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Assessment basis</th>
+<th style="text-align: right;">Report with EDV</th>
+<th style="text-align: right;">Report without EDV</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1,750.00 €</td>
+<td style="text-align: right;">383.57 €</td>
+<td style="text-align: right;">460.28 €</td>
+</tr>
+<tr>
+<td style="text-align: right;">2,000.00 €</td>
+<td style="text-align: right;">402.75 €</td>
+<td style="text-align: right;">483.30 €</td>
+</tr>
+<tr>
+<td style="text-align: right;">2,250.00 €</td>
+<td style="text-align: right;">422.89 €</td>
+<td style="text-align: right;">507.47 €</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th></th>
+<th style="text-align: right;">Example 1</th>
+<th style="text-align: right;">Example 2</th>
+<th style="text-align: right;">Example 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Repair cost net</td>
+<td style="text-align: right;">2,000.00 €</td>
+<td style="text-align: right;">1,700.00 €</td>
+<td style="text-align: right;">1,700.00 €</td>
+</tr>
+<tr>
+<td>+ Depreciation</td>
+<td style="text-align: right;">100.00 €</td>
+<td style="text-align: right;">100.00 €</td>
+<td style="text-align: right;">100.00 €</td>
+</tr>
+<tr>
+<td>= Repair effort</td>
+<td style="text-align: right;">2,100.00 €</td>
+<td style="text-align: right;">1,800.00 €</td>
+<td style="text-align: right;">1,800.00 €</td>
+</tr>
+<tr>
+<td>Replacement value gross</td>
+<td style="text-align: right;">1,900.00 €</td>
+<td style="text-align: right;">2,000.00 €</td>
+<td style="text-align: right;">2,000.00 €</td>
+</tr>
+<tr>
+<td><strong>Case value</strong> (higher value)</td>
+<td style="text-align: right;">2,100.00 €</td>
+<td style="text-align: right;">2,000.00 €</td>
+<td style="text-align: right;">2,000.00 €</td>
+</tr>
+<tr>
+<td>Matching assessment basis</td>
+<td style="text-align: right;">2,250.00 €</td>
+<td style="text-align: right;">2,000.00 €</td>
+<td style="text-align: right;">2,000.00 €</td>
+</tr>
+<tr>
+<td>Report type</td>
+<td style="text-align: right;">with EDV</td>
+<td style="text-align: right;">with EDV</td>
+<td style="text-align: right;">without EDV</td>
+</tr>
+<tr>
+<td><strong>Fee net</strong></td>
+<td style="text-align: right;"><strong>422.89 €</strong></td>
+<td style="text-align: right;"><strong>402.75 €</strong></td>
+<td style="text-align: right;"><strong>483.30 €</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="where-do-i-find-the-values">Where do I find the values?</h3>
+<ul>
+<li><strong>Fee table</strong>: The name is shown in the description of the line item "Honorar", e.g. "according to fee table Default".</li>
+<li><strong>Case data</strong>: Click on "CSV Export" under "Damage cases". For every case the export contains, among others, the columns
+  "Repair cost net", "Depreciation", "Repair effort", "Replacement value gross" and "Expert fee".</li>
+</ul>
+<p>If the fee does not match the fee table, the table may have been changed after the invoice was created,
+or the line item was edited manually in the draft.
+To recalculate a draft, delete it and click on "Invoice" next to the damage case again.</p>
+<h3 id="fee-without-a-fee-table">Fee without a fee table</h3>
+<ul>
+<li><strong>Custom fee</strong>: Select "None" as the fee table and enter the "Expert fee" manually.
+  Exactly this amount is charged, and the note "according to fee table" is omitted.</li>
+<li><strong>No fee</strong>: Select "None" and leave the expert fee empty. The invoice then has no line item "Honorar".</li>
+</ul>
+<p>The line item "Honorar" is also missing if the selected fee table has no entries, or if the fee in the matching entry is 0.00 €.</p>
+<h2 id="error-messages-when-loading-a-damage-case">Error messages when loading a damage case</h2>
+<table>
+<thead>
+<tr>
+<th>Message</th>
+<th>What you can do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The case was not found at CombiSystems</td>
+<td>Check the client ID and the customer ID, otherwise contact CombiSystems.</td>
+</tr>
+<tr>
+<td>CombiSystems denied access to the case</td>
+<td>Check the client ID and the customer ID, otherwise contact CombiSystems.</td>
+</tr>
+<tr>
+<td>CombiSystems did not respond within 30 seconds</td>
+<td>Click on "Try again" later.</td>
+</tr>
+<tr>
+<td>No invoice contact was delivered</td>
+<td>ZEIT.IO has set another customer instead. Check the invoice recipient in the draft.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="which-combisystems-products-support-the-integration-with-zeitio">Which CombiSystems products support the integration with ZEIT.IO?</h3>
+<p>CombiPlus and CombiNext support the integration with ZEIT.IO. The old desktop version from CombiSystems is not supported.</p>
+<h3 id="do-i-have-to-activate-the-integration-in-combiplus-or-combinext">Do I have to activate the integration in CombiPlus or CombiNext?</h3>
+<p>Yes. The ZEIT.IO integration has to be switched on actively in both CombiPlus and CombiNext. It also has to be activated in ZEIT.IO, in the settings of the organisation under "AddOns".</p>
+<h3 id="how-is-the-fee-on-the-invoice-calculated">How is the fee on the invoice calculated?</h3>
+<p>ZEIT.IO takes the higher value of the repair effort (repair cost net plus depreciation) and the replacement value gross. In the fee table, the entry with the next assessment basis that is greater than or equal to this value applies. Depending on the selection, the fee for a report with EDV or without EDV is charged.</p>
+<h3 id="how-do-i-update-a-fee-table-via-csv">How do I update a fee table via CSV?</h3>
+<p>Import the changed fees under a new table name and assign the new table to your customers. Alternatively, delete the old entries and import the file with the same name. Existing entries are not overwritten by the import.</p>
+<h3 id="why-is-the-line-item-honorar-missing-on-the-invoice">Why is the line item "Honorar" missing on the invoice?</h3>
+<p>The line item "Honorar" is missing if "None" is selected as the fee table and no expert fee is entered, if the fee table has no entries, or if the fee in the matching entry is 0.00 €.</p>
+<h3 id="is-the-invoice-transmitted-to-combisystems-automatically">Is the invoice transmitted to CombiSystems automatically?</h3>
+<p>Yes. As soon as you finalize the invoice, ZEIT.IO transmits the invoice number, the amounts and the invoice document to CombiSystems.</p>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "CombiSystems integration for CombiPlus and CombiNext",
+      "description": "Invoice damage cases from CombiPlus and CombiNext in ZEIT.IO: activate the integration, import your fee table and verify how the expert fee is calculated.",
+      "inLanguage": "en",
+      "url": "https://docs.zeit.io/integrations/combisystems.en/",
+      "mainEntityOfPage": "https://docs.zeit.io/integrations/combisystems.en/",
+      "author": {
+        "@type": "Organization",
+        "name": "ZEIT.IO",
+        "url": "https://zeit.io"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ZEIT.IO",
+        "url": "https://zeit.io"
+      },
+      "about": [
+        {
+          "@type": "Organization",
+          "name": "CombiSystems"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "CombiPlus",
+          "applicationCategory": "BusinessApplication"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "CombiNext",
+          "applicationCategory": "BusinessApplication"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "url": "https://docs.zeit.io/integrations/combisystems.en/",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which CombiSystems products support the integration with ZEIT.IO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CombiPlus and CombiNext support the integration with ZEIT.IO. The old desktop version from CombiSystems is not supported."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to activate the integration in CombiPlus or CombiNext?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The ZEIT.IO integration has to be switched on actively in both CombiPlus and CombiNext. It also has to be activated in ZEIT.IO, in the settings of the organisation under \"AddOns\"."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is the fee on the invoice calculated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ZEIT.IO takes the higher value of the repair effort (repair cost net plus depreciation) and the replacement value gross. In the fee table, the entry with the next assessment basis that is greater than or equal to this value applies. Depending on the selection, the fee for a report with EDV or without EDV is charged."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I update a fee table via CSV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Import the changed fees under a new table name and assign the new table to your customers. Alternatively, delete the old entries and import the file with the same name. Existing entries are not overwritten by the import."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the line item \"Honorar\" missing on the invoice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The line item \"Honorar\" is missing if \"None\" is selected as the fee table and no expert fee is entered, if the fee table has no entries, or if the fee in the matching entry is 0.00 €."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the invoice transmitted to CombiSystems automatically?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. As soon as you finalize the invoice, ZEIT.IO transmits the invoice number, the amounts and the invoice document to CombiSystems."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2027 REIZ Solutions GmbH
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://github.com/zeit-io/zeit-user-docs" target="_blank" rel="noopener" title="GitHub" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://www.youtube.com/channel/UCStqDRc35lVJ_7Y2RLdBR3g/videos" target="_blank" rel="noopener" title="YouTube" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M549.7 124.1c-6.2-23.7-24.8-42.3-48.3-48.6C458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5c-23.5 6.3-42 24.9-48.3 48.6C15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8C117.3 448 288.1 448 288.1 448s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6V175.2l142.7 81.2z"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.c21346df.min.js"></script>
+      
+    
+  </body>
+</html>

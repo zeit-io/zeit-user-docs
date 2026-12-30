@@ -62,6 +62,8 @@ nav:
     - google: 'integrations/google.en.md'
     - microsoft: 'integrations/microsoft.md'
     - microsoft: 'integrations/microsoft.en.md'
+    - combisystems: 'integrations/combisystems.md'
+    - combisystems: 'integrations/combisystems.en.md'
     - chrome_extension: 'integrations/chrome.md'
     - chrome_extension: 'integrations/chrome.en.md'
     - firefox_addon: 'integrations/firefox.md'
@@ -149,6 +151,7 @@ plugins:
           microsoft: "Microsoft"
           rechnungsartikel: "Rechnungsartikel"
           honorartabellen: "Honorartabellen"
+          combisystems: "CombiSystems"
           chrome_extension: "Chrome-Erweiterung"
           firefox_addon: "Firefox-AddOn"
           edge_addon: "Edge-AddOn"
@@ -178,6 +181,7 @@ plugins:
           microsoft: "Microsoft"
           rechnungsartikel: "Invoice items"
           honorartabellen: "Fee tables"
+          combisystems: "CombiSystems"
           chrome_extension: "Chrome-Extension"
           firefox_addon: "Firefox-AddOn"
           edge_addon: "Edge-AddOn"

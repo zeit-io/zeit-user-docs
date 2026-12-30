@@ -1421,6 +1421,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../integrations/combisystems/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CombiSystems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../integrations/chrome/" class="md-nav__link">
         
   
@@ -1608,14 +1636,15 @@
 </ul>
 <h1 id="honorartabellen">Honorartabellen</h1>
 <p>Honorartabellen legen fest, welches Gutachterhonorar ZEIT.IO für einen Schadensfall in Rechnung stellt.
-Sie werden für Organisationen verwendet, die ihre Schadensfälle aus CombiSystems nach ZEIT.IO übertragen
-und daraus automatisch Ausgangsrechnungen erstellen.
+Sie werden von KFZ-Sachverständigenbüros verwendet, die ihre Schadensfälle in ZEIT.IO abrechnen,
+z.B. über die <a href="../../integrations/combisystems/">CombiSystems-Integration</a>.
 Statt das Honorar für jeden Fall von Hand zu ermitteln, schlägt ZEIT.IO es anhand der Schadenshöhe in der
 Honorartabelle nach und trägt es als Position "Honorar" auf der Rechnung ein.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Honorartabellen stehen nur zur Verfügung, wenn die CombiSystems-Synchronisation in den
-Organisationseinstellungen aktiviert ist und Sie die Leserechte für Honorartabellen besitzen.</p>
+<p>Honorartabellen stehen nur zur Verfügung, wenn als Branche Ihrer Organisation "KFZ Sachverständigenbüro"
+eingestellt ist oder die CombiSystems-Integration aktiviert ist.
+Außerdem benötigen Sie die Leserechte für Honorartabellen. Zum Bearbeiten und Importieren benötigen Sie die Schreibrechte.</p>
 </div>
 <h2 id="aufbau-einer-honorartabelle">Aufbau einer Honorartabelle</h2>
 <p>Eine Honorartabelle besteht aus mehreren Einträgen. Einträge mit demselben Namen bilden zusammen eine Tabelle.
@@ -1625,21 +1654,24 @@ Ein Eintrag besteht aus folgenden Feldern:</p>
 <ul>
 <li><strong>Honorartabelle</strong>: Der Name der Tabelle, zu der dieser Eintrag gehört.</li>
 <li><strong>Bemessungsgrundlage</strong>: Die Obergrenze des Fallwerts, für den dieser Eintrag gilt.</li>
-<li><strong>Gutachten mit EDV</strong>: Das Honorar für ein Gutachten mit EDV-gestützten Datensätzen.
-  Dieser Wert wird auf der Rechnung als Honorar berechnet.</li>
+<li><strong>Gutachten mit EDV</strong>: Das Honorar für ein Gutachten mit EDV-gestützten Datensätzen.</li>
 <li><strong>Gutachten ohne EDV</strong>: Das Honorar für ein Gutachten ohne EDV-gestützte Datensätze.</li>
-<li><strong>Schadenbericht / Prognose</strong>: Das Honorar für einen Schadenbericht oder eine Prognose.</li>
+<li><strong>Schadenbericht / Prognose</strong>: Das Honorar für einen Schadenbericht oder eine Prognose.
+  Dieser Wert wird für die Rechnung derzeit nicht verwendet.</li>
 </ul>
+<p>Ob das Honorar mit oder ohne EDV berechnet wird, wählen Sie beim Erstellen der Rechnung aus.</p>
 <p>Innerhalb einer Tabelle darf jede Bemessungsgrundlage nur einmal vorkommen.</p>
-<p>Beim Aktivieren der CombiSystems-Synchronisation legt ZEIT.IO automatisch eine Honorartabelle mit dem
-Namen "Default" an. Diese können Sie an Ihre eigenen Honorare anpassen.</p>
+<p>Wenn Sie die CombiSystems-Integration aktivieren oder die Branche "KFZ Sachverständigenbüro" einstellen, legt ZEIT.IO
+automatisch eine Honorartabelle mit dem Namen "Default" an, falls es noch keine Honorartabelle gibt. Diese können Sie an Ihre eigenen Honorare anpassen.</p>
 <h2 id="honorartabellen-verwalten">Honorartabellen verwalten</h2>
-<p>Die Honorartabellen finden Sie im Hauptmenü unter "Rechnungen -&gt; Honorartabellen".
+<p>Die Honorartabellen finden Sie im Hauptmenü unter "Buchhaltung" im Bereich "Stammdaten &amp; Bank".
 Hier sehen Sie alle Einträge aller Honorartabellen Ihrer Organisation und können sie nach Tabellenname
 und Bemessungsgrundlage filtern.</p>
 <ul>
 <li>Mit dem Button "Neuen Eintrag anlegen" fügen Sie einen einzelnen Eintrag hinzu.</li>
-<li>Über das Dropdown neben dem Button können Sie mit "CSV importieren" viele Einträge auf einmal importieren.</li>
+<li>Mit dem Stift-Symbol bearbeiten Sie einen Eintrag, mit dem Papierkorb-Symbol löschen Sie ihn.</li>
+<li>Mit "Ausgewählte löschen" löschen Sie alle Einträge, die Sie in der Liste markiert haben.</li>
+<li>Mit dem Button "CSV importieren" können Sie viele Einträge auf einmal importieren.</li>
 <li>Über "CSV Export" unter der Liste exportieren Sie die aktuell gefilterten Einträge.</li>
 </ul>
 <p>Das Importformat entspricht dem Exportformat. Sie können also eine Honorartabelle exportieren,
@@ -1648,8 +1680,15 @@ Einträge, die es bereits gibt, werden beim Import als Fehler gemeldet und nicht
 <h2 id="honorartabelle-einem-kunden-zuordnen">Honorartabelle einem Kunden zuordnen</h2>
 <p>Jeder Kunde hat genau eine Honorartabelle. Sie wählen sie in den Stammdaten des Kunden im Feld "Honorartabelle" aus.
 Wählen Sie "Keine", wenn für diesen Kunden kein Honorar berechnet werden soll.</p>
+<p>Die Honorartabelle des Kunden ist beim Erstellen der Rechnung vorausgewählt. Sie können dort eine andere Honorartabelle auswählen.
+Ist beim Schadensfall bereits eine Honorartabelle oder ein Gutachterhonorar gespeichert, dann hat diese Angabe Vorrang.</p>
 <p>Welche Honorartabelle ein neu angelegter Kunde erhält, legen Sie in den Organisationseinstellungen unter
 "Honorartabelle" fest. Eine Änderung dieser Einstellung wirkt nur auf neue Kunden, bestehende Kunden bleiben unverändert.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Das Feld "Honorartabelle" beim Kunden und der Menüpunkt in den Organisationseinstellungen sind nur sichtbar,
+wenn als Branche "KFZ Sachverständigenbüro" eingestellt ist.</p>
+</div>
 <h2 id="so-wird-das-honorar-ermittelt">So wird das Honorar ermittelt</h2>
 <p>Für jeden Schadensfall ermittelt ZEIT.IO zuerst den Wert, mit dem in der Honorartabelle nachgeschlagen wird.
 Dafür werden zwei Werte gegeneinander abgewogen:</p>
@@ -1663,16 +1702,17 @@ Dafür werden zwei Werte gegeneinander abgewogen:</p>
    dann wird diese Summe verwendet.</li>
 <li>Andernfalls wird der Wiederbeschaffungswert verwendet.</li>
 </ol>
-<p>Mit diesem Wert sucht ZEIT.IO in der Honorartabelle des Kunden den ersten Eintrag,
-dessen Bemessungsgrundlage <strong>größer oder gleich</strong> dem Wert ist. Das Honorar aus der Spalte
-"Gutachten mit EDV" dieses Eintrags wird auf die Rechnung übernommen.
+<p>Mit diesem Wert sucht ZEIT.IO in der ausgewählten Honorartabelle den ersten Eintrag,
+dessen Bemessungsgrundlage <strong>größer oder gleich</strong> dem Wert ist. Je nach Auswahl beim Erstellen der Rechnung
+wird das Honorar aus der Spalte "Gutachten mit EDV" oder "Gutachten ohne EDV" dieses Eintrags auf die Rechnung übernommen.
 Liegt der Wert über der höchsten Bemessungsgrundlage der Tabelle, dann gilt der Eintrag mit der höchsten Bemessungsgrundlage.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>Abzüge, z.B. aufgrund von Vorschäden, werden derzeit noch nicht berücksichtigt.</p>
 </div>
 <h2 id="beispiel">Beispiel</h2>
-<p>Die Honorartabelle des Kunden enthält unter anderem diese beiden Einträge:</p>
+<p>Beim Erstellen der Rechnung wurde "Gutachten mit EDV" ausgewählt.
+Die ausgewählte Honorartabelle enthält unter anderem diese beiden Einträge:</p>
 <table>
 <thead>
 <tr>

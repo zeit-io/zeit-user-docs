@@ -10,6 +10,7 @@ Neben der REST API gibt es noch weitere Integrationen die hier aufgelistet sind:
 
 - [Google SSO](./google.md)
 - [Microsoft Entra SSO](./microsoft.md)
+- [CombiSystems](./combisystems.md)
 - [Firefox](./firefox.md)
 - [Chrome](./chrome.md)
 - [Edge](./edge.md)

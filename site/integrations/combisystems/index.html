@@ -1,0 +1,2674 @@
+
+<!doctype html>
+<html lang="de" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Schadensfälle aus CombiPlus und CombiNext in ZEIT.IO abrechnen: Integration aktivieren, Honorartabelle importieren und das Gutachterhonorar nachrechnen.">
+      
+      
+      
+        <link rel="canonical" href="https://docs.zeit.io/integrations/combisystems/">
+      
+      
+        <link rel="prev" href="../microsoft/">
+      
+      
+        <link rel="next" href="../chrome/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+    
+    
+      
+        <title>CombiSystems-Integration für CombiPlus und CombiNext - ZEIT.IO Dokumentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#combisystems-integration-fur-combiplus-und-combinext" class="md-skip">
+          Zum Inhalt
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Kopfzeile">
+    <a href="../.." title="ZEIT.IO Dokumentation" class="md-header__button md-logo" aria-label="ZEIT.IO Dokumentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            ZEIT.IO Dokumentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              CombiSystems-Integration für CombiPlus und CombiNext
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="green" data-md-color-accent="green"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="green" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Suche" placeholder="Suche" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Suche">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Zurücksetzen" aria-label="Zurücksetzen" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Suche wird initialisiert
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="ZEIT.IO Dokumentation" class="md-nav__button md-logo" aria-label="ZEIT.IO Dokumentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    ZEIT.IO Dokumentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Allgemein
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Allgemein
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mitarbeiter Kontext
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Mitarbeiter Kontext
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mitarbeiter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Allgemein
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mitarbeiter/zeiterfassung/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zeiterfassung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mitarbeiter/urlaube/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Urlaube
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Freiberufler Kontext
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Freiberufler Kontext
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../freiberufler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../freiberufler/onboarding/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Onboarding
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../freiberufler/gutschriftverfahren/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gutschriftverfahren
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../freiberufler/projekte/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Projekte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../freiberufler/zeiterfassung/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zeiterfassung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../freiberufler/ausgaben/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ausgaben
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../freiberufler/genehmigungsverfahren/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Genehmigungsverfahren
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../freiberufler/leistungsnachweise/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Leistungsnachweise
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Genehmiger Kontext
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Genehmiger Kontext
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../genehmiger/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Allgemein
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Organisations Kontext
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Organisations Kontext
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../organisationen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Allgemein
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../organisationen/projekte/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Projekte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../organisationen/genehmiger/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Genehmiger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../organisationen/mitarbeiter_vertraege/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mitarbeiterverträge
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../organisationen/urlaube/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Urlaube
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../organisationen/kunden/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kunden
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../organisationen/auto-invoicing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Auto-Ausgangsrechnungen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../organisationen/rechnungsausgang/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rechnungsausgang
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../organisationen/rechnungsartikel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rechnungsartikel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../organisationen/honorartabellen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Honorartabellen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../organisationen/orga-einstellungen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Organisationseinstellungen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Integrationen
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Integrationen
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Allgemein
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../google/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Google
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../microsoft/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Microsoft
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CombiSystems
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CombiSystems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Inhaltsverzeichnis">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Inhaltsverzeichnis
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#unterstutzte-combisystems-produkte" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Unterstützte CombiSystems-Produkte
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#integration-aktivieren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Integration aktivieren
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Integration aktivieren">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#in-combiplus-oder-combinext-aktivieren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        In CombiPlus oder CombiNext aktivieren
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#in-zeitio-aktivieren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        In ZEIT.IO aktivieren
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#berechtigungen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Berechtigungen
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#schadensfall-abrechnen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schadensfall abrechnen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#honorartabelle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Honorartabelle
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Honorartabelle">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#einzelne-eintrage-andern" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Einzelne Einträge ändern
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#honorartabelle-per-csv-importieren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Honorartabelle per CSV importieren
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bestehende-honorartabelle-per-csv-aktualisieren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bestehende Honorartabelle per CSV aktualisieren
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#welche-honorartabelle-wird-verwendet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Welche Honorartabelle wird verwendet?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#so-wird-das-honorar-berechnet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        So wird das Honorar berechnet
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="So wird das Honorar berechnet">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#schritt-1-fallwert-ermitteln" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schritt 1: Fallwert ermitteln
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#schritt-2-eintrag-in-der-honorartabelle-suchen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schritt 2: Eintrag in der Honorartabelle suchen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#schritt-3-honorar-ablesen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schritt 3: Honorar ablesen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#beispiele" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Beispiele
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wo-finde-ich-die-werte" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wo finde ich die Werte?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#honorar-ohne-honorartabelle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Honorar ohne Honorartabelle
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fehlermeldungen-beim-laden-eines-schadensfalls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fehlermeldungen beim Laden eines Schadensfalls
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#haufige-fragen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Häufige Fragen
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Häufige Fragen">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#welche-combisystems-produkte-unterstutzen-die-integration-mit-zeitio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Welche CombiSystems-Produkte unterstützen die Integration mit ZEIT.IO?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#muss-ich-die-integration-in-combiplus-oder-combinext-extra-aktivieren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Muss ich die Integration in CombiPlus oder CombiNext extra aktivieren?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wie-wird-das-honorar-auf-der-rechnung-berechnet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wie wird das Honorar auf der Rechnung berechnet?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wie-aktualisiere-ich-eine-honorartabelle-per-csv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wie aktualisiere ich eine Honorartabelle per CSV?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#warum-fehlt-die-position-honorar-auf-der-rechnung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Warum fehlt die Position "Honorar" auf der Rechnung?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wird-die-rechnung-automatisch-an-combisystems-ubertragen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wird die Rechnung automatisch an CombiSystems übertragen?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chrome/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chrome-Erweiterung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../firefox/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Firefox-AddOn
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../edge/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Edge-AddOn
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Inhaltsverzeichnis">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Inhaltsverzeichnis
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#unterstutzte-combisystems-produkte" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Unterstützte CombiSystems-Produkte
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#integration-aktivieren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Integration aktivieren
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Integration aktivieren">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#in-combiplus-oder-combinext-aktivieren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        In CombiPlus oder CombiNext aktivieren
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#in-zeitio-aktivieren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        In ZEIT.IO aktivieren
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#berechtigungen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Berechtigungen
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#schadensfall-abrechnen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schadensfall abrechnen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#honorartabelle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Honorartabelle
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Honorartabelle">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#einzelne-eintrage-andern" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Einzelne Einträge ändern
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#honorartabelle-per-csv-importieren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Honorartabelle per CSV importieren
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bestehende-honorartabelle-per-csv-aktualisieren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bestehende Honorartabelle per CSV aktualisieren
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#welche-honorartabelle-wird-verwendet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Welche Honorartabelle wird verwendet?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#so-wird-das-honorar-berechnet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        So wird das Honorar berechnet
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="So wird das Honorar berechnet">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#schritt-1-fallwert-ermitteln" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schritt 1: Fallwert ermitteln
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#schritt-2-eintrag-in-der-honorartabelle-suchen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schritt 2: Eintrag in der Honorartabelle suchen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#schritt-3-honorar-ablesen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schritt 3: Honorar ablesen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#beispiele" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Beispiele
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wo-finde-ich-die-werte" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wo finde ich die Werte?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#honorar-ohne-honorartabelle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Honorar ohne Honorartabelle
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fehlermeldungen-beim-laden-eines-schadensfalls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fehlermeldungen beim Laden eines Schadensfalls
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#haufige-fragen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Häufige Fragen
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Häufige Fragen">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#welche-combisystems-produkte-unterstutzen-die-integration-mit-zeitio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Welche CombiSystems-Produkte unterstützen die Integration mit ZEIT.IO?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#muss-ich-die-integration-in-combiplus-oder-combinext-extra-aktivieren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Muss ich die Integration in CombiPlus oder CombiNext extra aktivieren?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wie-wird-das-honorar-auf-der-rechnung-berechnet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wie wird das Honorar auf der Rechnung berechnet?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wie-aktualisiere-ich-eine-honorartabelle-per-csv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wie aktualisiere ich eine Honorartabelle per CSV?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#warum-fehlt-die-position-honorar-auf-der-rechnung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Warum fehlt die Position "Honorar" auf der Rechnung?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wird-die-rechnung-automatisch-an-combisystems-ubertragen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wird die Rechnung automatisch an CombiSystems übertragen?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<ul>
+<li class="i18n-link i18n-link-found i18n-link-en"><a href="../../integrations/combisystems.en/">English</a></li>
+</ul>
+<h1 id="combisystems-integration-fur-combiplus-und-combinext">CombiSystems-Integration für CombiPlus und CombiNext</h1>
+<p>Mit der CombiSystems-Integration rechnen KFZ-Sachverständigenbüros ihre Schadensfälle aus <strong>CombiPlus</strong> und <strong>CombiNext</strong> direkt in ZEIT.IO ab.
+Die Integration muss auf beiden Seiten aktiviert werden: in CombiPlus oder CombiNext <strong>und</strong> in ZEIT.IO.</p>
+<p>Das übernimmt die Integration für Sie:</p>
+<ul>
+<li>ZEIT.IO lädt die Falldaten und den Rechnungskontakt aus CombiSystems.</li>
+<li>Das Gutachterhonorar wird anhand einer Honorartabelle ermittelt.</li>
+<li>Die abgeschlossene Rechnung wird automatisch an CombiSystems zurück übermittelt.</li>
+</ul>
+<h2 id="unterstutzte-combisystems-produkte">Unterstützte CombiSystems-Produkte</h2>
+<p>CombiSystems ist ein Hersteller von Software für KFZ-Sachverständigenbüros.
+Die beiden Online-Produkte unterstützen die Integration mit ZEIT.IO, die alte Desktop-Version nicht:</p>
+<table>
+<thead>
+<tr>
+<th>Produkt von CombiSystems</th>
+<th>Art</th>
+<th>Integration mit ZEIT.IO</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CombiNext</td>
+<td>Online, das neuere Produkt</td>
+<td>Ja</td>
+</tr>
+<tr>
+<td>CombiPlus</td>
+<td>Online</td>
+<td>Ja</td>
+</tr>
+<tr>
+<td>Alte Desktop-Version</td>
+<td>Desktop</td>
+<td>Nein</td>
+</tr>
+</tbody>
+</table>
+<h2 id="integration-aktivieren">Integration aktivieren</h2>
+<p>Die Integration ist nicht automatisch aktiv. Sie müssen sie sowohl in Ihrem CombiSystems-Produkt als auch in ZEIT.IO aktivieren.</p>
+<h3 id="in-combiplus-oder-combinext-aktivieren">In CombiPlus oder CombiNext aktivieren</h3>
+<p>Aktivieren Sie die ZEIT.IO-Integration in dem Produkt, mit dem Sie arbeiten. Das ist in CombiPlus und in CombiNext erforderlich.
+Wenn Sie die Einstellung nicht finden, wenden Sie sich bitte an CombiSystems.</p>
+<h3 id="in-zeitio-aktivieren">In ZEIT.IO aktivieren</h3>
+<p>Für die Aktivierung benötigen Sie Admin-Rechte in Ihrer Organisation sowie die Mandanten-ID und die Kunden-ID,
+unter denen Ihre Organisation bei CombiSystems geführt wird.</p>
+<ol>
+<li>Öffnen Sie die Einstellungen Ihrer Organisation und klicken Sie auf "AddOns".</li>
+<li>Klicken Sie bei "CombiSystems" auf "Konfigurieren".</li>
+<li>Tragen Sie die <strong>Mandanten-ID</strong> und die <strong>Kunden-ID</strong> ein.</li>
+<li>Schalten Sie "Integration mit CombiSystems aktivieren" ein.</li>
+<li>Klicken Sie auf "Speichern".</li>
+</ol>
+<p>Wenn Sie über einen Link aus CombiPlus oder CombiNext zu ZEIT.IO kommen, dann sind die beiden IDs bereits ausgefüllt.
+Prüfen Sie in diesem Fall die Angaben und klicken Sie auf "Speichern".</p>
+<p>Die folgenden Angaben sind optional:</p>
+<ul>
+<li><strong>Weiteren Mandanten hinzufügen</strong>: Sie können bis zu 5 weitere Paare aus Mandanten-ID und Kunden-ID angeben.
+  ZEIT.IO sucht einen Schadensfall zuerst beim ersten Mandanten und danach bei den weiteren.</li>
+<li><strong>API-URL</strong> und <strong>API-Key</strong>: Füllen Sie diese Felder nur aus, wenn Ihre Organisation eine eigene CombiSystems-Instanz nutzt.
+  Es müssen immer beide Felder zusammen angegeben werden.</li>
+</ul>
+<p>Beim Aktivieren legt ZEIT.IO automatisch den Artikel "Bilder" an und, falls Ihre Organisation noch keine Honorartabelle hat,
+die Honorartabelle "Default".</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Fehlt der Menüpunkt "Schadensfälle" im Hauptmenü? Dann aktivieren Sie ihn in den Einstellungen Ihrer Organisation
+unter "Hauptmenü". Außerdem muss in den Einstellungen eine Bankverbindung hinterlegt sein,
+damit Sie Rechnungen erstellen können.</p>
+</div>
+<h3 id="berechtigungen">Berechtigungen</h3>
+<p>Admins dürfen alles. Allen anderen Mitgliedern der Organisation können Sie diese Rechte einzeln geben:</p>
+<table>
+<thead>
+<tr>
+<th>Aufgabe</th>
+<th>Benötigtes Recht</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Integration konfigurieren</td>
+<td>Admin</td>
+</tr>
+<tr>
+<td>Schadensfälle einsehen / bearbeiten</td>
+<td>Lese- / Schreibrecht Schadensfälle</td>
+</tr>
+<tr>
+<td>Honorartabellen einsehen / bearbeiten und importieren</td>
+<td>Lese- / Schreibrecht Honorartabellen</td>
+</tr>
+<tr>
+<td>Rechnung zu einem Schadensfall erstellen</td>
+<td>Schreibrecht Ausgangsrechnungen</td>
+</tr>
+</tbody>
+</table>
+<h2 id="schadensfall-abrechnen">Schadensfall abrechnen</h2>
+<ol>
+<li>Öffnen Sie den Schadensfall über den Link aus CombiPlus oder CombiNext, oder klicken Sie in ZEIT.IO unter "Schadensfälle"
+   beim gewünschten Fall auf "Fakturieren". ZEIT.IO lädt dann die aktuellen Falldaten aus CombiSystems.</li>
+<li>Prüfen Sie den Kunden und den Rechnungsempfänger. Den Kunden legt ZEIT.IO anhand des Rechnungskontakts
+   aus CombiSystems automatisch an, wenn es ihn noch nicht gibt.</li>
+<li>Wählen Sie die <strong>Honorartabelle</strong> und die Art des Gutachtens: <strong>Gutachten mit EDV</strong> oder <strong>Gutachten ohne EDV</strong>.</li>
+<li>Klicken Sie auf "Rechnung erstellen". ZEIT.IO erstellt einen Rechnungsentwurf, den Sie noch bearbeiten können.</li>
+<li>Schließen Sie die Rechnung ab. ZEIT.IO übermittelt danach die Rechnungsnummer, die Beträge und das Rechnungsdokument
+   automatisch an CombiSystems.</li>
+</ol>
+<p>Der Rechnungsentwurf enthält diese Positionen:</p>
+<ul>
+<li><strong>Honorar</strong>: Das Gutachterhonorar, siehe <a href="#so-wird-das-honorar-berechnet">So wird das Honorar berechnet</a>.</li>
+<li><strong>Bilder</strong>: Die Anzahl der Bilder aus dem Schadensfall, multipliziert mit dem Preis des Artikels "Bilder".
+  Voreingestellt sind 2,00 € netto pro Bild. Den Preis können Sie bei den <a href="../../organisationen/rechnungsartikel/">Rechnungsartikeln</a> ändern.</li>
+</ul>
+<p>Fallnummer, Schadennummer, Kennzeichen und die Nummern der Versicherung werden ebenfalls auf die Rechnung übernommen.</p>
+<p>Pro Schadensfall ist nur eine Rechnung möglich. Wenn Sie die Rechnung stornieren, können Sie den Fall erneut abrechnen.
+Falls die Übermittlung an CombiSystems einmal nicht funktioniert hat, können Sie sie im Aktionsmenü der Rechnung mit
+"Senden an CombiSystems" wiederholen.</p>
+<h2 id="honorartabelle">Honorartabelle</h2>
+<p>Die Honorartabelle legt fest, welches Honorar bei welcher Schadenshöhe berechnet wird.
+Sie finden die Honorartabellen im Hauptmenü unter "Buchhaltung" im Bereich "Stammdaten &amp; Bank".
+Jeder Eintrag besteht aus einer <strong>Bemessungsgrundlage</strong>, also der Obergrenze des Fallwerts, und den dazugehörigen Honoraren.
+Alle Einträge mit demselben Namen bilden zusammen eine Tabelle.
+Die einzelnen Felder sind auf der Seite <a href="../../organisationen/honorartabellen/">Honorartabellen</a> beschrieben.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Die automatisch angelegte Honorartabelle "Default" ist mit Werten von ZEIT.IO vorbelegt.
+Prüfen Sie diese und passen Sie sie an Ihre eigenen Honorare an, bevor Sie die erste Rechnung abschließen.</p>
+</div>
+<h3 id="einzelne-eintrage-andern">Einzelne Einträge ändern</h3>
+<ul>
+<li>Klicken Sie in der Liste auf den Namen oder das Stift-Symbol eines Eintrags, um ihn zu bearbeiten.</li>
+<li>Mit "Neuen Eintrag anlegen" fügen Sie eine weitere Bemessungsgrundlage hinzu.</li>
+<li>Mit "Ausgewählte löschen" löschen Sie alle Einträge, die Sie in der Liste markiert haben.</li>
+</ul>
+<p>Änderungen gelten für alle Rechnungen, die Sie danach erstellen. Bereits erstellte Rechnungen und Entwürfe bleiben unverändert.</p>
+<h3 id="honorartabelle-per-csv-importieren">Honorartabelle per CSV importieren</h3>
+<p>Das Importformat entspricht dem Exportformat. Am einfachsten verwenden Sie daher einen Export als Vorlage:</p>
+<ol>
+<li>Klicken Sie unter der Liste der Honorartabellen auf "CSV Export". Es werden die aktuell gefilterten Einträge exportiert.</li>
+<li>Bearbeiten Sie die Datei in einer Tabellenkalkulation, z.B. in Excel oder LibreOffice.</li>
+<li>Speichern Sie die Datei als CSV mit Semikolon als Trennzeichen und der Kodierung UTF-8.</li>
+<li>Klicken Sie auf "CSV importieren", wählen Sie die Datei aus und klicken Sie erneut auf "CSV importieren".</li>
+</ol>
+<p>Eine CSV-Datei sieht zum Beispiel so aus:</p>
+<div class="highlight"><pre><span></span><code>Honorartabelle;Bemessungsgrundlage;Gutachten mit EDV;Gutachten ohne EDV;Schadenbericht / Prognose;Erstellt am;Aktualisiert am
+Tabelle 2027;2.000,00;410,00;492,00;0,00;;
+Tabelle 2027;2.250,00;430,00;516,00;0,00;;
+</code></pre></div>
+<p>Bitte beachten Sie dabei:</p>
+<ul>
+<li>Die Kopfzeile muss unverändert bleiben. An ihr erkennt ZEIT.IO, ob die Zahlen im deutschen (<code>2.000,00</code>)
+  oder im englischen Format (<code>2,000.00</code>) geschrieben sind.</li>
+<li>Jede Zeile muss alle 7 Spalten enthalten. "Erstellt am" und "Aktualisiert am" werden nicht ausgewertet und dürfen leer sein.</li>
+<li>Beträge stehen ohne Währungszeichen in der Datei.</li>
+<li>Der Name der Honorartabelle darf kein Semikolon enthalten.</li>
+</ul>
+<h3 id="bestehende-honorartabelle-per-csv-aktualisieren">Bestehende Honorartabelle per CSV aktualisieren</h3>
+<p>Der Import legt nur <strong>neue</strong> Einträge an. Gibt es in einer Honorartabelle bereits einen Eintrag mit derselben Bemessungsgrundlage,
+dann wird die Zeile als Fehler gemeldet und der vorhandene Eintrag <strong>nicht</strong> überschrieben.
+Um viele Honorare auf einmal zu ändern, haben Sie zwei Möglichkeiten:</p>
+<ul>
+<li><strong>Neue Tabelle anlegen (empfohlen)</strong>: Vergeben Sie in der CSV-Datei einen neuen Namen, z.B. "Tabelle 2027", und importieren Sie sie.
+  Ordnen Sie die neue Tabelle danach Ihren Kunden zu. Die alte Tabelle bleibt so zum Nachrechnen älterer Rechnungen erhalten.</li>
+<li><strong>Einträge ersetzen</strong>: Exportieren Sie die Tabelle zuerst als Sicherung. Löschen Sie dann die alten Einträge
+  und importieren Sie die geänderte Datei unter demselben Namen. Die Zuordnung zu den Kunden bleibt dabei erhalten.</li>
+</ul>
+<h3 id="welche-honorartabelle-wird-verwendet">Welche Honorartabelle wird verwendet?</h3>
+<p>Beim Erstellen der Rechnung ist eine Honorartabelle vorausgewählt. Sie können dort jederzeit eine andere auswählen.
+Die Vorauswahl ergibt sich in dieser Reihenfolge:</p>
+<ol>
+<li>die Honorartabelle, die beim Schadensfall gespeichert ist</li>
+<li>die Honorartabelle aus den Stammdaten des Kunden</li>
+<li>die "Honorartabelle für neue Kunden" aus den Einstellungen Ihrer Organisation</li>
+</ol>
+<p>Ist beim Schadensfall keine Honorartabelle, aber bereits ein Gutachterhonorar gespeichert, dann ist keine Tabelle vorausgewählt.</p>
+<p>Die "Honorartabelle für neue Kunden" ändern Sie in den Einstellungen unter "Honorartabelle".
+Dieser Menüpunkt und das Feld "Honorartabelle" in den Stammdaten des Kunden erscheinen nur, wenn als Branche "KFZ Sachverständigenbüro" eingestellt ist.</p>
+<h2 id="so-wird-das-honorar-berechnet">So wird das Honorar berechnet</h2>
+<p>Mit den folgenden Schritten können Sie die Position "Honorar" auf jeder Rechnung nachrechnen.</p>
+<h3 id="schritt-1-fallwert-ermitteln">Schritt 1: Fallwert ermitteln</h3>
+<p>ZEIT.IO vergleicht zwei Werte aus dem Schadensfall:</p>
+<ul>
+<li><strong>Instandsetzungsaufwand</strong> = Instandsetzung netto + Wertminderung</li>
+<li><strong>Wiederbeschaffungswert brutto</strong></li>
+</ul>
+<p>Der <strong>höhere</strong> der beiden Werte ist der Fallwert. Der Restwert spielt keine Rolle,
+und Abzüge, z.B. aufgrund von Vorschäden, werden nicht berücksichtigt.</p>
+<h3 id="schritt-2-eintrag-in-der-honorartabelle-suchen">Schritt 2: Eintrag in der Honorartabelle suchen</h3>
+<p>Es gilt der Eintrag mit der kleinsten Bemessungsgrundlage, die <strong>größer oder gleich</strong> dem Fallwert ist.
+Es wird also immer auf die nächste Stufe aufgerundet und nicht zwischen zwei Stufen interpoliert.
+Liegt der Fallwert über der höchsten Bemessungsgrundlage, dann gilt der Eintrag mit der höchsten Bemessungsgrundlage.</p>
+<h3 id="schritt-3-honorar-ablesen">Schritt 3: Honorar ablesen</h3>
+<p>Welche Spalte gilt, hängt von der Auswahl beim Erstellen der Rechnung ab:</p>
+<ul>
+<li><strong>Gutachten mit EDV</strong>: Es gilt der Betrag aus der Spalte "Gutachten mit EDV".</li>
+<li><strong>Gutachten ohne EDV</strong>: Es gilt der Betrag aus der Spalte "Gutachten ohne EDV".</li>
+</ul>
+<p>Dieser Betrag steht als Nettobetrag mit der Menge 1 in der Position "Honorar". Die Umsatzsteuer kommt noch hinzu.
+Die Spalte "Schadenbericht / Prognose" wird für die Rechnung derzeit nicht verwendet.</p>
+<h3 id="beispiele">Beispiele</h3>
+<p>Die Honorartabelle enthält unter anderem diese drei Einträge:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Bemessungsgrundlage</th>
+<th style="text-align: right;">Gutachten mit EDV</th>
+<th style="text-align: right;">Gutachten ohne EDV</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1.750,00 €</td>
+<td style="text-align: right;">383,57 €</td>
+<td style="text-align: right;">460,28 €</td>
+</tr>
+<tr>
+<td style="text-align: right;">2.000,00 €</td>
+<td style="text-align: right;">402,75 €</td>
+<td style="text-align: right;">483,30 €</td>
+</tr>
+<tr>
+<td style="text-align: right;">2.250,00 €</td>
+<td style="text-align: right;">422,89 €</td>
+<td style="text-align: right;">507,47 €</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th></th>
+<th style="text-align: right;">Beispiel 1</th>
+<th style="text-align: right;">Beispiel 2</th>
+<th style="text-align: right;">Beispiel 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Instandsetzung netto</td>
+<td style="text-align: right;">2.000,00 €</td>
+<td style="text-align: right;">1.700,00 €</td>
+<td style="text-align: right;">1.700,00 €</td>
+</tr>
+<tr>
+<td>+ Wertminderung</td>
+<td style="text-align: right;">100,00 €</td>
+<td style="text-align: right;">100,00 €</td>
+<td style="text-align: right;">100,00 €</td>
+</tr>
+<tr>
+<td>= Instandsetzungsaufwand</td>
+<td style="text-align: right;">2.100,00 €</td>
+<td style="text-align: right;">1.800,00 €</td>
+<td style="text-align: right;">1.800,00 €</td>
+</tr>
+<tr>
+<td>Wiederbeschaffungswert brutto</td>
+<td style="text-align: right;">1.900,00 €</td>
+<td style="text-align: right;">2.000,00 €</td>
+<td style="text-align: right;">2.000,00 €</td>
+</tr>
+<tr>
+<td><strong>Fallwert</strong> (höherer Wert)</td>
+<td style="text-align: right;">2.100,00 €</td>
+<td style="text-align: right;">2.000,00 €</td>
+<td style="text-align: right;">2.000,00 €</td>
+</tr>
+<tr>
+<td>Passende Bemessungsgrundlage</td>
+<td style="text-align: right;">2.250,00 €</td>
+<td style="text-align: right;">2.000,00 €</td>
+<td style="text-align: right;">2.000,00 €</td>
+</tr>
+<tr>
+<td>Art des Gutachtens</td>
+<td style="text-align: right;">mit EDV</td>
+<td style="text-align: right;">mit EDV</td>
+<td style="text-align: right;">ohne EDV</td>
+</tr>
+<tr>
+<td><strong>Honorar netto</strong></td>
+<td style="text-align: right;"><strong>422,89 €</strong></td>
+<td style="text-align: right;"><strong>402,75 €</strong></td>
+<td style="text-align: right;"><strong>483,30 €</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="wo-finde-ich-die-werte">Wo finde ich die Werte?</h3>
+<ul>
+<li><strong>Honorartabelle</strong>: Der Name steht in der Beschreibung der Position "Honorar", z.B. "gem. Honorartabelle Default".</li>
+<li><strong>Falldaten</strong>: Klicken Sie unter "Schadensfälle" auf "CSV Export". Der Export enthält für jeden Fall unter anderem die Spalten
+  "Instandsetzung netto", "Wertminderung", "Instandsetzungsaufwand", "Wiederbeschaffungswert brutto" und "Gutachterhonorar".</li>
+</ul>
+<p>Wenn das Honorar nicht mit der Honorartabelle übereinstimmt, wurde die Tabelle möglicherweise nach dem Erstellen der Rechnung geändert,
+oder die Position wurde im Entwurf von Hand angepasst.
+Um einen Entwurf neu zu berechnen, löschen Sie ihn und klicken beim Schadensfall erneut auf "Fakturieren".</p>
+<h3 id="honorar-ohne-honorartabelle">Honorar ohne Honorartabelle</h3>
+<ul>
+<li><strong>Eigenes Honorar</strong>: Wählen Sie bei der Honorartabelle "Keine" und tragen Sie das "Gutachterhonorar" von Hand ein.
+  Es wird genau dieser Betrag berechnet, und der Hinweis "gem. Honorartabelle" entfällt.</li>
+<li><strong>Kein Honorar</strong>: Wählen Sie "Keine" und lassen Sie das Gutachterhonorar leer. Die Rechnung enthält dann keine Position "Honorar".</li>
+</ul>
+<p>Die Position "Honorar" fehlt auch, wenn die gewählte Honorartabelle keine Einträge hat oder das Honorar im passenden Eintrag 0,00 € beträgt.</p>
+<h2 id="fehlermeldungen-beim-laden-eines-schadensfalls">Fehlermeldungen beim Laden eines Schadensfalls</h2>
+<table>
+<thead>
+<tr>
+<th>Meldung</th>
+<th>Was Sie tun können</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Der Schadensfall wurde bei CombiSystems nicht gefunden</td>
+<td>Prüfen Sie Mandanten-ID und Kunden-ID und wenden Sie sich sonst an CombiSystems.</td>
+</tr>
+<tr>
+<td>CombiSystems hat den Zugriff verweigert</td>
+<td>Prüfen Sie Mandanten-ID und Kunden-ID und wenden Sie sich sonst an CombiSystems.</td>
+</tr>
+<tr>
+<td>CombiSystems hat nicht innerhalb von 30 Sekunden geantwortet</td>
+<td>Klicken Sie später auf "Erneut versuchen".</td>
+</tr>
+<tr>
+<td>Kein Rechnungskontakt geliefert</td>
+<td>ZEIT.IO hat ersatzweise einen anderen Kunden eingesetzt. Prüfen Sie den Rechnungsempfänger im Entwurf.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="haufige-fragen">Häufige Fragen</h2>
+<h3 id="welche-combisystems-produkte-unterstutzen-die-integration-mit-zeitio">Welche CombiSystems-Produkte unterstützen die Integration mit ZEIT.IO?</h3>
+<p>CombiPlus und CombiNext unterstützen die Integration mit ZEIT.IO. Die alte Desktop-Version von CombiSystems wird nicht unterstützt.</p>
+<h3 id="muss-ich-die-integration-in-combiplus-oder-combinext-extra-aktivieren">Muss ich die Integration in CombiPlus oder CombiNext extra aktivieren?</h3>
+<p>Ja. Die ZEIT.IO-Integration muss in CombiPlus und in CombiNext aktiv eingeschaltet werden. Zusätzlich muss sie in ZEIT.IO in den Einstellungen der Organisation unter "AddOns" aktiviert werden.</p>
+<h3 id="wie-wird-das-honorar-auf-der-rechnung-berechnet">Wie wird das Honorar auf der Rechnung berechnet?</h3>
+<p>ZEIT.IO nimmt den höheren Wert aus Instandsetzungsaufwand (Instandsetzung netto plus Wertminderung) und Wiederbeschaffungswert brutto. In der Honorartabelle gilt dann der Eintrag mit der nächsten Bemessungsgrundlage, die größer oder gleich diesem Wert ist. Je nach Auswahl wird das Honorar für ein Gutachten mit EDV oder ohne EDV berechnet.</p>
+<h3 id="wie-aktualisiere-ich-eine-honorartabelle-per-csv">Wie aktualisiere ich eine Honorartabelle per CSV?</h3>
+<p>Importieren Sie die geänderten Honorare unter einem neuen Tabellennamen und ordnen Sie die neue Tabelle Ihren Kunden zu. Alternativ löschen Sie die alten Einträge und importieren die Datei unter demselben Namen. Vorhandene Einträge werden beim Import nicht überschrieben.</p>
+<h3 id="warum-fehlt-die-position-honorar-auf-der-rechnung">Warum fehlt die Position "Honorar" auf der Rechnung?</h3>
+<p>Die Position "Honorar" fehlt, wenn als Honorartabelle "Keine" ausgewählt und kein Gutachterhonorar eingetragen ist, wenn die Honorartabelle keine Einträge hat oder wenn das Honorar im passenden Eintrag 0,00 € beträgt.</p>
+<h3 id="wird-die-rechnung-automatisch-an-combisystems-ubertragen">Wird die Rechnung automatisch an CombiSystems übertragen?</h3>
+<p>Ja. Sobald Sie die Rechnung abschließen, übermittelt ZEIT.IO die Rechnungsnummer, die Beträge und das Rechnungsdokument an CombiSystems.</p>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "CombiSystems-Integration für CombiPlus und CombiNext",
+      "description": "Schadensfälle aus CombiPlus und CombiNext in ZEIT.IO abrechnen: Integration aktivieren, Honorartabelle importieren und das Gutachterhonorar nachrechnen.",
+      "inLanguage": "de",
+      "url": "https://docs.zeit.io/integrations/combisystems/",
+      "mainEntityOfPage": "https://docs.zeit.io/integrations/combisystems/",
+      "author": {
+        "@type": "Organization",
+        "name": "ZEIT.IO",
+        "url": "https://zeit.io"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ZEIT.IO",
+        "url": "https://zeit.io"
+      },
+      "about": [
+        {
+          "@type": "Organization",
+          "name": "CombiSystems"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "CombiPlus",
+          "applicationCategory": "BusinessApplication"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "CombiNext",
+          "applicationCategory": "BusinessApplication"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "de",
+      "url": "https://docs.zeit.io/integrations/combisystems/",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Welche CombiSystems-Produkte unterstützen die Integration mit ZEIT.IO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CombiPlus und CombiNext unterstützen die Integration mit ZEIT.IO. Die alte Desktop-Version von CombiSystems wird nicht unterstützt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Muss ich die Integration in CombiPlus oder CombiNext extra aktivieren?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Die ZEIT.IO-Integration muss in CombiPlus und in CombiNext aktiv eingeschaltet werden. Zusätzlich muss sie in ZEIT.IO in den Einstellungen der Organisation unter \"AddOns\" aktiviert werden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie wird das Honorar auf der Rechnung berechnet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ZEIT.IO nimmt den höheren Wert aus Instandsetzungsaufwand (Instandsetzung netto plus Wertminderung) und Wiederbeschaffungswert brutto. In der Honorartabelle gilt dann der Eintrag mit der nächsten Bemessungsgrundlage, die größer oder gleich diesem Wert ist. Je nach Auswahl wird das Honorar für ein Gutachten mit EDV oder ohne EDV berechnet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie aktualisiere ich eine Honorartabelle per CSV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Importieren Sie die geänderten Honorare unter einem neuen Tabellennamen und ordnen Sie die neue Tabelle Ihren Kunden zu. Alternativ löschen Sie die alten Einträge und importieren die Datei unter demselben Namen. Vorhandene Einträge werden beim Import nicht überschrieben."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Warum fehlt die Position \"Honorar\" auf der Rechnung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die Position \"Honorar\" fehlt, wenn als Honorartabelle \"Keine\" ausgewählt und kein Gutachterhonorar eingetragen ist, wenn die Honorartabelle keine Einträge hat oder wenn das Honorar im passenden Eintrag 0,00 € beträgt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wird die Rechnung automatisch an CombiSystems übertragen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Sobald Sie die Rechnung abschließen, übermittelt ZEIT.IO die Rechnungsnummer, die Beträge und das Rechnungsdokument an CombiSystems."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2027 REIZ Solutions GmbH
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://github.com/zeit-io/zeit-user-docs" target="_blank" rel="noopener" title="GitHub" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://www.youtube.com/channel/UCStqDRc35lVJ_7Y2RLdBR3g/videos" target="_blank" rel="noopener" title="YouTube" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M549.7 124.1c-6.2-23.7-24.8-42.3-48.3-48.6C458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5c-23.5 6.3-42 24.9-48.3 48.6C15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8C117.3 448 288.1 448 288.1 448s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6V175.2l142.7 81.2z"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "In Zwischenablage kopiert", "clipboard.copy": "In Zwischenablage kopieren", "search.result.more.one": "1 weiteres Suchergebnis auf dieser Seite", "search.result.more.other": "# weitere Suchergebnisse auf dieser Seite", "search.result.none": "Keine Suchergebnisse", "search.result.one": "1 Suchergebnis", "search.result.other": "# Suchergebnisse", "search.result.placeholder": "Suchbegriff eingeben", "search.result.term.missing": "Es fehlt", "select.version": "Version ausw\u00e4hlen"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.c21346df.min.js"></script>
+      
+    
+  </body>
+</html>
