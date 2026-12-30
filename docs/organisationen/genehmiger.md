@@ -90,7 +90,7 @@ In diesem Kontext können Genehmiger, organisationsübergreifend, zu allen Proje
 Eine Anleitung für die Genehmiger selbst finden Sie unter [Genehmiger Kontext](../genehmiger/index.md).
 
 - Der Genehmiger kann hier, auch schon bevor ein Timesheet eingereicht wird, die gebuchten Projektzeiten einsehen.
-- Der Genehmiger kann hier jederzeit bereits genehmigte und abgelehnte Timesheets/Ausgaben einsehen und hat damit eine Historie.
+- Der Genehmiger kann hier jederzeit genehmigte und abgelehnte Timesheets sowie genehmigte Ausgaben einsehen und hat damit eine Historie. Abgelehnte Ausgaben gehen als Entwurf an das Projekt-Mitglied zurück und erscheinen erst nach erneuter Einreichung wieder.
 - Der Genehmiger kann hier jederzeit sehen, wie viele Stunden bereits auf ein Projekt gebucht wurden und wie viele Stunden noch gebucht werden können.
 - **Die Identität des Genehmigers ist durch Benutzernamen und Passwort geschützt!** 
 

@@ -195,12 +195,12 @@ Beim Timesheet steht unter "Was passiert nach der Genehmigung?" direkt unter den
 | Anlass | Wann? |
 |---|---|
 | **Neues Timesheet** | Sofort nach der Einreichung |
-| **Neue Ausgaben** | Sofort, wenn der Tag einer Ihrer Erinnerungstage ist, sonst am nächsten Erinnerungstag |
+| **Neue Ausgaben** | Sofort nach der Einreichung, auch bei einer erneuten Einreichung |
 | **Erinnerung** | An jedem Ihrer Erinnerungstage, solange noch etwas aussteht |
 | **Neuer Kommentar** | Wenn jemand anderes eine Einreichung kommentiert |
 | **Stornierung** | Wenn die Organisation eine genehmigte Einreichung storniert |
 
-Ihre Erinnerungstage legt die Organisation für jedes Projekt fest. Üblich ist Montag bis Freitag. Möchten Sie seltener erinnert
+Die Erinnerungstage gelten nur für Erinnerungen. Die Organisation legt sie für jedes Projekt fest. Üblich ist Montag bis Freitag. Möchten Sie seltener erinnert
 werden, bitten Sie die Organisation, die Wochentage anzupassen.
 
 ## FAQs

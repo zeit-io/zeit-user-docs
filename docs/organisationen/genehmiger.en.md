@@ -92,7 +92,7 @@ In this context, approvers can view and approve all booked times, timesheets and
 A guide for the approvers themselves is available under [Approver context](../genehmiger/index.en.md).
 
 - The approver can view the booked project times here, even before a timesheet is submitted.
-- The approver can view approved and rejected timesheets/expenses here at any time and thus has a history.
+- The approver can view approved and rejected timesheets as well as approved expenses here at any time and thus has a history. Declined expenses go back to the project member as a draft and only show up again after they have been resubmitted.
 - The approver can see here at any time how many hours have already been booked on a project and how many hours can still be booked.
 - **The identity of the approver is protected by a username and password!**
 

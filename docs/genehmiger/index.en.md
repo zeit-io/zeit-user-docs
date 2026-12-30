@@ -189,12 +189,12 @@ On a timesheet, the section "What happens after approval?" right below the butto
 | Occasion | When? |
 |---|---|
 | **New timesheet** | Immediately after submission |
-| **New expenses** | Immediately if the day is one of your reminder days, otherwise on the next reminder day |
+| **New expenses** | Immediately after submission, also after a resubmission |
 | **Reminder** | On each of your reminder days, as long as something is pending |
 | **New comment** | When someone else comments on a submission |
 | **Cancellation** | When the organisation cancels an approved submission |
 
-The organisation sets your reminder days for each project. Monday to Friday is common. If you want fewer reminders, ask the organisation
+Reminder days only apply to reminders. The organisation sets them for each project. Monday to Friday is common. If you want fewer reminders, ask the organisation
 to adjust the weekdays.
 
 ## FAQs
