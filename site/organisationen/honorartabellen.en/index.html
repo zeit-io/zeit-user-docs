@@ -6,6 +6,8 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
+        <meta name="description" content="Create a fee table (Honorartabelle) in ZEIT.IO, import and update it via CSV, and see how the expert fee is calculated from the assessment basis, with examples.">
+      
       
       
         <link rel="canonical" href="https://docs.zeit.io/organisationen/honorartabellen.en/">
@@ -25,7 +27,7 @@
     
     
       
-        <title>Fee tables - ZEIT.IO Dokumentation</title>
+        <title>Fee tables (Honorartabelle) for motor vehicle experts - ZEIT.IO Dokumentation</title>
       
     
     
@@ -50,6 +52,8 @@
         <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
       
     
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
     
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -76,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#fee-tables" class="md-skip">
+        <a href="#fee-tables-honorartabelle-for-motor-vehicle-experts" class="md-skip">
           Skip to content
         </a>
       
@@ -112,7 +116,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Fee tables
+              Fee tables (Honorartabelle) for motor vehicle experts
             
           </span>
         </div>
@@ -135,7 +139,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="green" data-md-color-accent="green"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
     
       <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -145,7 +149,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="green" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
     
       <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -1207,6 +1211,28 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#import-a-fee-table-via-csv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Import a fee table via CSV
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#update-an-existing-fee-table-via-csv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Update an existing fee table via CSV
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#assign-a-fee-table-to-a-customer" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1218,10 +1244,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#how-the-fee-is-determined" class="md-nav__link">
+  <a href="#which-fee-table-is-used" class="md-nav__link">
     <span class="md-ellipsis">
       
-        How the fee is determined
+        Which fee table is used?
       
     </span>
   </a>
@@ -1229,13 +1255,168 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#example" class="md-nav__link">
+  <a href="#how-the-fee-is-calculated" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Example
+        How the fee is calculated
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="How the fee is calculated">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-determine-the-case-value" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: Determine the case value
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-find-the-entry-in-the-fee-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: Find the entry in the fee table
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-read-the-fee" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: Read the fee
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#where-do-i-find-the-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where do I find the values?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fee-without-a-fee-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fee without a fee table
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#frequently-asked-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frequently asked questions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Frequently asked questions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-is-a-fee-table-honorartabelle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is a fee table (Honorartabelle)?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-is-the-expert-fee-calculated" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How is the expert fee calculated?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-happens-if-the-case-value-is-above-the-highest-assessment-basis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What happens if the case value is above the highest assessment basis?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#does-the-csv-import-overwrite-existing-entries" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Does the CSV import overwrite existing entries?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#are-the-fees-in-the-fee-table-net-or-gross" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Are the fees in the fee table net or gross?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-is-the-line-item-honorar-missing-on-the-invoice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why is the line item "Honorar" missing on the invoice?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1582,6 +1763,28 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#import-a-fee-table-via-csv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Import a fee table via CSV
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#update-an-existing-fee-table-via-csv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Update an existing fee table via CSV
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#assign-a-fee-table-to-a-customer" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1593,10 +1796,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#how-the-fee-is-determined" class="md-nav__link">
+  <a href="#which-fee-table-is-used" class="md-nav__link">
     <span class="md-ellipsis">
       
-        How the fee is determined
+        Which fee table is used?
       
     </span>
   </a>
@@ -1604,13 +1807,168 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#example" class="md-nav__link">
+  <a href="#how-the-fee-is-calculated" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Example
+        How the fee is calculated
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="How the fee is calculated">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-determine-the-case-value" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: Determine the case value
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-find-the-entry-in-the-fee-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: Find the entry in the fee table
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-read-the-fee" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: Read the fee
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#where-do-i-find-the-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where do I find the values?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fee-without-a-fee-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fee without a fee table
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#frequently-asked-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frequently asked questions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Frequently asked questions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-is-a-fee-table-honorartabelle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is a fee table (Honorartabelle)?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-is-the-expert-fee-calculated" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How is the expert fee calculated?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-happens-if-the-case-value-is-above-the-highest-assessment-basis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What happens if the case value is above the highest assessment basis?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#does-the-csv-import-overwrite-existing-entries" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Does the CSV import overwrite existing entries?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#are-the-fees-in-the-fee-table-net-or-gross" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Are the fees in the fee table net or gross?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-is-the-line-item-honorar-missing-on-the-invoice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why is the line item "Honorar" missing on the invoice?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1634,12 +1992,13 @@
 <ul>
 <li class="i18n-link i18n-link-found i18n-link-de"><a href="../../organisationen/honorartabellen/">Deutsch</a></li>
 </ul>
-<h1 id="fee-tables">Fee tables</h1>
-<p>Fee tables define which expert fee ZEIT.IO charges for a damage case.
-They are used by motor vehicle expert offices that invoice their damage cases in ZEIT.IO,
-e.g. through the <a href="../../integrations/combisystems.en/">CombiSystems integration</a>.
-Instead of determining the fee for every case by hand, ZEIT.IO looks it up in the fee table based on the
-amount of the damage and adds it to the invoice as the line item "Honorar".</p>
+<h1 id="fee-tables-honorartabelle-for-motor-vehicle-experts">Fee tables (Honorartabelle) for motor vehicle experts</h1>
+<p>A fee table (German: Honorartabelle) defines which expert fee a motor vehicle expert office charges for which amount of damage.
+ZEIT.IO looks up the fee for every damage case in the fee table and adds it to the invoice as the line item "Honorar".</p>
+<p><strong>The calculation in short:</strong> The higher value of the repair effort and the replacement value is the case value.
+The fee of the next assessment basis that is greater than or equal to the case value applies.</p>
+<p>Fee tables are used, for example, for damage cases from CombiPlus and CombiNext.
+How to invoice them is described on the page <a href="../../integrations/combisystems.en/">CombiSystems integration</a>.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>Fee tables are only available if the industry of your organisation is set to "Motor vehicle expert office"
@@ -1654,15 +2013,19 @@ An entry consists of the following fields:</p>
 <ul>
 <li><strong>Fee table</strong>: The name of the table this entry belongs to.</li>
 <li><strong>Assessment basis</strong>: The upper limit of the case value this entry applies to.</li>
-<li><strong>Report with EDV</strong>: The fee for a report with EDV supported data records.</li>
+<li><strong>Report with EDV</strong>: The fee for a report with EDV supported data records. EDV stands for electronic data processing.</li>
 <li><strong>Report without EDV</strong>: The fee for a report without EDV supported data records.</li>
 <li><strong>Damage report / forecast</strong>: The fee for a damage report or a forecast.
   This value is currently not used for the invoice.</li>
 </ul>
-<p>You choose whether the fee with or without EDV is charged when you create the invoice.</p>
 <p>Within one table, each assessment basis may only occur once.</p>
 <p>When you activate the CombiSystems integration or set the industry to "Motor vehicle expert office", ZEIT.IO
-automatically creates a fee table named "Default" if there is no fee table yet. You can adjust it to your own fees.</p>
+automatically creates a fee table named "Default" if there is no fee table yet.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The fee table "Default" is prefilled with values from ZEIT.IO.
+Check them and adjust them to your own fees before you finalize the first invoice.</p>
+</div>
 <h2 id="manage-fee-tables">Manage fee tables</h2>
 <p>You find the fee tables in the main menu under "Accounting" in the section "Master data &amp; bank".
 Here you see all entries of all fee tables of your organisation and can filter them by table name
@@ -1674,14 +2037,41 @@ and assessment basis.</p>
 <li>With the "Import CSV" button you import many entries at once.</li>
 <li>With "CSV Export" below the list you export the currently filtered entries.</li>
 </ul>
-<p>The import format is the export format. So you can export a fee table, edit it in a spreadsheet
-or add a new table name, and import it again.
-Entries that already exist are reported as an error during the import and are not changed.</p>
+<p>Changes apply to all invoices you create afterwards. Existing invoices and drafts remain unchanged.</p>
+<h2 id="import-a-fee-table-via-csv">Import a fee table via CSV</h2>
+<p>The import format is the export format. So the easiest way is to use an export as a template:</p>
+<ol>
+<li>Click on "CSV Export" below the list of fee tables. The currently filtered entries are exported.</li>
+<li>Edit the file in a spreadsheet, e.g. in Excel or LibreOffice.</li>
+<li>Save the file as CSV with semicolons as separators and UTF-8 encoding.</li>
+<li>Click on "Import CSV", choose the file and click on "Import CSV" again.</li>
+</ol>
+<p>A CSV file looks like this, for example:</p>
+<div class="highlight"><pre><span></span><code>Fee table;Assessment basis;Report with EDV;Report without EDV;Damage report / forecast;Created at;Updated at
+Table 2027;2,000.00;410.00;492.00;0.00;;
+Table 2027;2,250.00;430.00;516.00;0.00;;
+</code></pre></div>
+<p>Please note:</p>
+<ul>
+<li>The header line must remain unchanged. ZEIT.IO uses it to detect whether the numbers are written in the
+  English (<code>2,000.00</code>) or in the German format (<code>2.000,00</code>).</li>
+<li>Every line must contain all 7 columns. "Created at" and "Updated at" are not evaluated and may be empty.</li>
+<li>Amounts are written without a currency symbol.</li>
+<li>The name of the fee table must not contain a semicolon.</li>
+</ul>
+<h2 id="update-an-existing-fee-table-via-csv">Update an existing fee table via CSV</h2>
+<p>The import only creates <strong>new</strong> entries. If a fee table already has an entry with the same assessment basis,
+the line is reported as an error and the existing entry is <strong>not</strong> overwritten.
+There are two ways to change many fees at once:</p>
+<ul>
+<li><strong>Create a new table (recommended)</strong>: Use a new name in the CSV file, e.g. "Table 2027", and import it.
+  Then assign the new table to your customers. This way the old table is kept for verifying older invoices.</li>
+<li><strong>Replace entries</strong>: First export the table as a backup. Then delete the old entries
+  and import the changed file with the same name. The assignment to the customers is kept.</li>
+</ul>
 <h2 id="assign-a-fee-table-to-a-customer">Assign a fee table to a customer</h2>
 <p>Every customer has exactly one fee table. You select it in the customer's master data in the field "Fee table".
 Select "None" if no fee should be charged for this customer.</p>
-<p>The fee table of the customer is preselected when you create the invoice. You can select another fee table there.
-If a fee table or an expert fee is already stored on the damage case, it takes precedence.</p>
 <p>Which fee table a newly created customer gets is set in the organisation settings under
 "Fee table". Changing this setting only affects new customers, existing customers remain unchanged.</p>
 <div class="admonition note">
@@ -1689,74 +2079,253 @@ If a fee table or an expert fee is already stored on the damage case, it takes p
 <p>The field "Fee table" of the customer and the menu item in the organisation settings are only visible
 if the industry is set to "Motor vehicle expert office".</p>
 </div>
-<h2 id="how-the-fee-is-determined">How the fee is determined</h2>
-<p>For every damage case, ZEIT.IO first determines the value that is looked up in the fee table.
-For that, two values are weighed against each other:</p>
-<ul>
-<li>the <strong>sum of repair costs (net) and depreciation (net)</strong></li>
-<li>the <strong>replacement value (gross)</strong></li>
-</ul>
-<p>The <strong>higher</strong> of the two values always counts:</p>
+<h2 id="which-fee-table-is-used">Which fee table is used?</h2>
+<p>A fee table is preselected when you create the invoice. You can always select another one there.
+The preselection is determined in this order:</p>
 <ol>
-<li>If the sum of repair costs and depreciation is <strong>greater</strong> than the replacement value,
-   this sum is used.</li>
-<li>Otherwise the replacement value is used.</li>
+<li>the fee table stored on the damage case</li>
+<li>the fee table in the master data of the customer</li>
+<li>the "Fee table for new customers" in the organisation settings</li>
 </ol>
-<p>With this value, ZEIT.IO searches the selected fee table for the first entry
-whose assessment basis is <strong>greater than or equal to</strong> the value. Depending on the selection
-made when creating the invoice, the fee from the column "Report with EDV" or "Report without EDV" of this entry is put on the invoice.
-If the value is above the highest assessment basis of the table, the entry with the highest assessment basis applies.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>Deductions, e.g. due to previous damages, are not taken into account yet.</p>
-</div>
-<h2 id="example">Example</h2>
-<p>"Report with EDV" was selected when the invoice was created.
-The selected fee table contains, among others, these two entries:</p>
+<p>If no fee table but an expert fee is already stored on the damage case, no table is preselected.</p>
+<h2 id="how-the-fee-is-calculated">How the fee is calculated</h2>
+<p>With the following steps you can reproduce the line item "Honorar" of every invoice.</p>
+<h3 id="step-1-determine-the-case-value">Step 1: Determine the case value</h3>
+<p>ZEIT.IO compares two values of the damage case:</p>
+<ul>
+<li><strong>Repair effort</strong> = repair cost (net) + depreciation (net)</li>
+<li><strong>Replacement value (gross)</strong></li>
+</ul>
+<p>The <strong>higher</strong> of the two values is the case value. The salvage value is irrelevant,
+and deductions, e.g. due to previous damages, are not taken into account.</p>
+<h3 id="step-2-find-the-entry-in-the-fee-table">Step 2: Find the entry in the fee table</h3>
+<p>The entry with the smallest assessment basis that is <strong>greater than or equal to</strong> the case value applies.
+So the value is always rounded up to the next step, there is no interpolation between two steps.
+If the case value is above the highest assessment basis, the entry with the highest assessment basis applies.</p>
+<h3 id="step-3-read-the-fee">Step 3: Read the fee</h3>
+<p>Which column applies depends on the selection made when the invoice was created:</p>
+<ul>
+<li><strong>Report with EDV</strong>: The amount in the column "Report with EDV" applies.</li>
+<li><strong>Report without EDV</strong>: The amount in the column "Report without EDV" applies.</li>
+</ul>
+<p>This amount is the net amount of the line item "Honorar", with the quantity 1. VAT is added on top.
+The column "Damage report / forecast" is currently not used for the invoice.</p>
+<h3 id="examples">Examples</h3>
+<p>The fee table contains, among others, these three entries:</p>
 <table>
 <thead>
 <tr>
 <th style="text-align: right;">Assessment basis</th>
 <th style="text-align: right;">Report with EDV</th>
+<th style="text-align: right;">Report without EDV</th>
 </tr>
 </thead>
 <tbody>
 <tr>
+<td style="text-align: right;">1,750.00 €</td>
+<td style="text-align: right;">383.57 €</td>
+<td style="text-align: right;">460.28 €</td>
+</tr>
+<tr>
 <td style="text-align: right;">2,000.00 €</td>
-<td style="text-align: right;">510.30 €</td>
+<td style="text-align: right;">402.75 €</td>
+<td style="text-align: right;">483.30 €</td>
 </tr>
 <tr>
 <td style="text-align: right;">2,250.00 €</td>
-<td style="text-align: right;">536.55 €</td>
+<td style="text-align: right;">422.89 €</td>
+<td style="text-align: right;">507.47 €</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Case 1: Repair costs and depreciation are higher than the replacement value</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th style="text-align: right;">Example 1</th>
+<th style="text-align: right;">Example 2</th>
+<th style="text-align: right;">Example 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Repair cost (net)</td>
+<td style="text-align: right;">2,000.00 €</td>
+<td style="text-align: right;">1,700.00 €</td>
+<td style="text-align: right;">1,700.00 €</td>
+</tr>
+<tr>
+<td>+ Depreciation (net)</td>
+<td style="text-align: right;">100.00 €</td>
+<td style="text-align: right;">100.00 €</td>
+<td style="text-align: right;">100.00 €</td>
+</tr>
+<tr>
+<td>= Repair effort</td>
+<td style="text-align: right;">2,100.00 €</td>
+<td style="text-align: right;">1,800.00 €</td>
+<td style="text-align: right;">1,800.00 €</td>
+</tr>
+<tr>
+<td>Replacement value (gross)</td>
+<td style="text-align: right;">1,900.00 €</td>
+<td style="text-align: right;">2,000.00 €</td>
+<td style="text-align: right;">2,000.00 €</td>
+</tr>
+<tr>
+<td><strong>Case value</strong> (higher value)</td>
+<td style="text-align: right;">2,100.00 €</td>
+<td style="text-align: right;">2,000.00 €</td>
+<td style="text-align: right;">2,000.00 €</td>
+</tr>
+<tr>
+<td>Matching assessment basis</td>
+<td style="text-align: right;">2,250.00 €</td>
+<td style="text-align: right;">2,000.00 €</td>
+<td style="text-align: right;">2,000.00 €</td>
+</tr>
+<tr>
+<td>Report type</td>
+<td style="text-align: right;">with EDV</td>
+<td style="text-align: right;">with EDV</td>
+<td style="text-align: right;">without EDV</td>
+</tr>
+<tr>
+<td><strong>Fee net</strong></td>
+<td style="text-align: right;"><strong>422.89 €</strong></td>
+<td style="text-align: right;"><strong>402.75 €</strong></td>
+<td style="text-align: right;"><strong>483.30 €</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="where-do-i-find-the-values">Where do I find the values?</h3>
 <ul>
-<li>Repair costs net: 2,000.00 €</li>
-<li>Depreciation net: 100.00 €</li>
-<li>Sum net: 2,100.00 €</li>
-<li>Replacement value gross: 1,900.00 €</li>
+<li><strong>Fee table</strong>: The name is shown in the description of the line item "Honorar", e.g. "according to fee table Default".</li>
+<li><strong>Case data</strong>: Click on "CSV Export" under "Damage cases". For every case the export contains, among others, the columns
+  "Repair cost net", "Depreciation", "Repair effort", "Replacement value gross" and "Expert fee".</li>
 </ul>
-<p>The sum of 2,100.00 € is greater than the replacement value of 1,900.00 €, so the sum counts.
-The first entry with an assessment basis of at least 2,100.00 € is the entry with 2,250.00 €.
-The invoice shows a fee of <strong>536.55 €</strong>.</p>
-<p><strong>Case 2: The replacement value is higher</strong></p>
+<p>If the fee does not match the fee table, the table may have been changed after the invoice was created,
+or the line item was edited manually in the draft.
+To recalculate a draft, delete it and click on "Invoice" next to the damage case again.</p>
+<h3 id="fee-without-a-fee-table">Fee without a fee table</h3>
 <ul>
-<li>Repair costs net: 1,700.00 €</li>
-<li>Depreciation net: 100.00 €</li>
-<li>Sum net: 1,800.00 €</li>
-<li>Replacement value gross: 1,900.00 €</li>
+<li><strong>Custom fee</strong>: Select "None" as the fee table and enter the "Expert fee" manually.
+  Exactly this amount is charged, and the note "according to fee table" is omitted.</li>
+<li><strong>No fee</strong>: Select "None" and leave the expert fee empty. The invoice then has no line item "Honorar".</li>
 </ul>
-<p>The sum of 1,800.00 € is less than the replacement value of 1,900.00 €, so the replacement value counts.
-The first entry with an assessment basis of at least 1,900.00 € is the entry with 2,000.00 €.
-The invoice shows a fee of <strong>510.30 €</strong>.</p>
+<p>The line item "Honorar" is also missing if the selected fee table has no entries, or if the fee in the matching entry is 0.00 €.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="what-is-a-fee-table-honorartabelle">What is a fee table (Honorartabelle)?</h3>
+<p>A fee table assigns an expert fee to every assessment basis. Motor vehicle expert offices use it to charge their fee depending on the amount of damage.</p>
+<h3 id="how-is-the-expert-fee-calculated">How is the expert fee calculated?</h3>
+<p>ZEIT.IO takes the higher value of the repair effort, which is repair cost (net) plus depreciation (net), and the replacement value (gross). In the fee table, the entry with the next assessment basis that is greater than or equal to this value applies.</p>
+<h3 id="what-happens-if-the-case-value-is-above-the-highest-assessment-basis">What happens if the case value is above the highest assessment basis?</h3>
+<p>Then the fee of the entry with the highest assessment basis applies.</p>
+<h3 id="does-the-csv-import-overwrite-existing-entries">Does the CSV import overwrite existing entries?</h3>
+<p>No. The import only creates new entries. Entries whose assessment basis already exists in the fee table are reported as an error and are not changed.</p>
+<h3 id="are-the-fees-in-the-fee-table-net-or-gross">Are the fees in the fee table net or gross?</h3>
+<p>The fees in the fee table are net amounts. VAT is added on top on the invoice.</p>
+<h3 id="why-is-the-line-item-honorar-missing-on-the-invoice">Why is the line item "Honorar" missing on the invoice?</h3>
+<p>Either "None" was selected and no expert fee was entered, or the fee table has no entries, or the fee in the matching entry is 0.00 €.</p>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Fee tables (Honorartabelle) for motor vehicle experts",
+      "description": "Create a fee table (Honorartabelle) in ZEIT.IO, import and update it via CSV, and see how the expert fee is calculated from the assessment basis, with examples.",
+      "inLanguage": "en",
+      "url": "https://docs.zeit.io/organisationen/honorartabellen.en/",
+      "mainEntityOfPage": "https://docs.zeit.io/organisationen/honorartabellen.en/",
+      "author": {
+        "@type": "Organization",
+        "name": "ZEIT.IO",
+        "url": "https://zeit.io"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ZEIT.IO",
+        "url": "https://zeit.io"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Fee table (Honorartabelle)"
+        },
+        {
+          "@type": "Thing",
+          "name": "Expert fee"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "url": "https://docs.zeit.io/organisationen/honorartabellen.en/",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a fee table (Honorartabelle)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A fee table assigns an expert fee to every assessment basis. Motor vehicle expert offices use it to charge their fee depending on the amount of damage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is the expert fee calculated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ZEIT.IO takes the higher value of the repair effort, which is repair cost (net) plus depreciation (net), and the replacement value (gross). In the fee table, the entry with the next assessment basis that is greater than or equal to this value applies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if the case value is above the highest assessment basis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Then the fee of the entry with the highest assessment basis applies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the CSV import overwrite existing entries?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The import only creates new entries. Entries whose assessment basis already exists in the fee table are reported as an error and are not changed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the fees in the fee table net or gross?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The fees in the fee table are net amounts. VAT is added on top on the invoice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the line item \"Honorar\" missing on the invoice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Either \"None\" was selected and no expert fee was entered, or the fee table has no entries, or the fee in the matching entry is 0.00 €."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 
 
 
 
 
 
+
+  
+  
 
 
 

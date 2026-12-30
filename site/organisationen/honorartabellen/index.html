@@ -6,6 +6,8 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
+        <meta name="description" content="Honorartabelle in ZEIT.IO anlegen, per CSV importieren und aktualisieren. So wird das Gutachterhonorar aus der Bemessungsgrundlage berechnet, mit Beispielen.">
+      
       
       
         <link rel="canonical" href="https://docs.zeit.io/organisationen/honorartabellen/">
@@ -25,7 +27,7 @@
     
     
       
-        <title>Honorartabellen - ZEIT.IO Dokumentation</title>
+        <title>Honorartabellen für KFZ-Sachverständige - ZEIT.IO Dokumentation</title>
       
     
     
@@ -50,6 +52,8 @@
         <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
       
     
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
     
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -76,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#honorartabellen" class="md-skip">
+        <a href="#honorartabellen-fur-kfz-sachverstandige" class="md-skip">
           Zum Inhalt
         </a>
       
@@ -112,7 +116,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Honorartabellen
+              Honorartabellen für KFZ-Sachverständige
             
           </span>
         </div>
@@ -135,7 +139,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="green" data-md-color-accent="green"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
     
       <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -145,7 +149,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="green" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
     
       <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -1207,6 +1211,28 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#honorartabelle-per-csv-importieren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Honorartabelle per CSV importieren
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#bestehende-honorartabelle-per-csv-aktualisieren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bestehende Honorartabelle per CSV aktualisieren
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#honorartabelle-einem-kunden-zuordnen" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1218,10 +1244,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#so-wird-das-honorar-ermittelt" class="md-nav__link">
+  <a href="#welche-honorartabelle-wird-verwendet" class="md-nav__link">
     <span class="md-ellipsis">
       
-        So wird das Honorar ermittelt
+        Welche Honorartabelle wird verwendet?
       
     </span>
   </a>
@@ -1229,13 +1255,168 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#beispiel" class="md-nav__link">
+  <a href="#so-wird-das-honorar-berechnet" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Beispiel
+        So wird das Honorar berechnet
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="So wird das Honorar berechnet">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#schritt-1-fallwert-ermitteln" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schritt 1: Fallwert ermitteln
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#schritt-2-eintrag-in-der-honorartabelle-suchen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schritt 2: Eintrag in der Honorartabelle suchen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#schritt-3-honorar-ablesen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schritt 3: Honorar ablesen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#beispiele" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Beispiele
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wo-finde-ich-die-werte" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wo finde ich die Werte?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#honorar-ohne-honorartabelle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Honorar ohne Honorartabelle
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#haufige-fragen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Häufige Fragen
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Häufige Fragen">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#was-ist-eine-honorartabelle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Was ist eine Honorartabelle?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wie-wird-das-gutachterhonorar-berechnet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wie wird das Gutachterhonorar berechnet?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#was-passiert-wenn-der-fallwert-uber-der-hochsten-bemessungsgrundlage-liegt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Was passiert, wenn der Fallwert über der höchsten Bemessungsgrundlage liegt?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uberschreibt-der-csv-import-vorhandene-eintrage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Überschreibt der CSV-Import vorhandene Einträge?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ist-das-honorar-in-der-honorartabelle-netto-oder-brutto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ist das Honorar in der Honorartabelle netto oder brutto?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#warum-fehlt-die-position-honorar-auf-der-rechnung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Warum fehlt die Position "Honorar" auf der Rechnung?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1582,6 +1763,28 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#honorartabelle-per-csv-importieren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Honorartabelle per CSV importieren
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#bestehende-honorartabelle-per-csv-aktualisieren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bestehende Honorartabelle per CSV aktualisieren
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#honorartabelle-einem-kunden-zuordnen" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1593,10 +1796,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#so-wird-das-honorar-ermittelt" class="md-nav__link">
+  <a href="#welche-honorartabelle-wird-verwendet" class="md-nav__link">
     <span class="md-ellipsis">
       
-        So wird das Honorar ermittelt
+        Welche Honorartabelle wird verwendet?
       
     </span>
   </a>
@@ -1604,13 +1807,168 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#beispiel" class="md-nav__link">
+  <a href="#so-wird-das-honorar-berechnet" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Beispiel
+        So wird das Honorar berechnet
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="So wird das Honorar berechnet">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#schritt-1-fallwert-ermitteln" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schritt 1: Fallwert ermitteln
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#schritt-2-eintrag-in-der-honorartabelle-suchen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schritt 2: Eintrag in der Honorartabelle suchen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#schritt-3-honorar-ablesen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schritt 3: Honorar ablesen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#beispiele" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Beispiele
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wo-finde-ich-die-werte" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wo finde ich die Werte?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#honorar-ohne-honorartabelle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Honorar ohne Honorartabelle
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#haufige-fragen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Häufige Fragen
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Häufige Fragen">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#was-ist-eine-honorartabelle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Was ist eine Honorartabelle?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wie-wird-das-gutachterhonorar-berechnet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wie wird das Gutachterhonorar berechnet?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#was-passiert-wenn-der-fallwert-uber-der-hochsten-bemessungsgrundlage-liegt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Was passiert, wenn der Fallwert über der höchsten Bemessungsgrundlage liegt?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uberschreibt-der-csv-import-vorhandene-eintrage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Überschreibt der CSV-Import vorhandene Einträge?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ist-das-honorar-in-der-honorartabelle-netto-oder-brutto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ist das Honorar in der Honorartabelle netto oder brutto?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#warum-fehlt-die-position-honorar-auf-der-rechnung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Warum fehlt die Position "Honorar" auf der Rechnung?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1634,12 +1992,13 @@
 <ul>
 <li class="i18n-link i18n-link-found i18n-link-en"><a href="../../organisationen/honorartabellen.en/">English</a></li>
 </ul>
-<h1 id="honorartabellen">Honorartabellen</h1>
-<p>Honorartabellen legen fest, welches Gutachterhonorar ZEIT.IO für einen Schadensfall in Rechnung stellt.
-Sie werden von KFZ-Sachverständigenbüros verwendet, die ihre Schadensfälle in ZEIT.IO abrechnen,
-z.B. über die <a href="../../integrations/combisystems/">CombiSystems-Integration</a>.
-Statt das Honorar für jeden Fall von Hand zu ermitteln, schlägt ZEIT.IO es anhand der Schadenshöhe in der
-Honorartabelle nach und trägt es als Position "Honorar" auf der Rechnung ein.</p>
+<h1 id="honorartabellen-fur-kfz-sachverstandige">Honorartabellen für KFZ-Sachverständige</h1>
+<p>Eine Honorartabelle legt fest, welches Gutachterhonorar ein KFZ-Sachverständigenbüro bei welcher Schadenshöhe berechnet.
+ZEIT.IO schlägt das Honorar für jeden Schadensfall in der Honorartabelle nach und trägt es als Position "Honorar" auf der Rechnung ein.</p>
+<p><strong>Die Berechnung in Kurzform:</strong> Der höhere Wert aus Instandsetzungsaufwand und Wiederbeschaffungswert ist der Fallwert.
+Es gilt das Honorar der nächsten Bemessungsgrundlage, die größer oder gleich dem Fallwert ist.</p>
+<p>Honorartabellen werden zum Beispiel für Schadensfälle aus CombiPlus und CombiNext verwendet.
+Wie Sie diese abrechnen, lesen Sie auf der Seite <a href="../../integrations/combisystems/">CombiSystems-Integration</a>.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>Honorartabellen stehen nur zur Verfügung, wenn als Branche Ihrer Organisation "KFZ Sachverständigenbüro"
@@ -1659,10 +2018,14 @@ Ein Eintrag besteht aus folgenden Feldern:</p>
 <li><strong>Schadenbericht / Prognose</strong>: Das Honorar für einen Schadenbericht oder eine Prognose.
   Dieser Wert wird für die Rechnung derzeit nicht verwendet.</li>
 </ul>
-<p>Ob das Honorar mit oder ohne EDV berechnet wird, wählen Sie beim Erstellen der Rechnung aus.</p>
 <p>Innerhalb einer Tabelle darf jede Bemessungsgrundlage nur einmal vorkommen.</p>
 <p>Wenn Sie die CombiSystems-Integration aktivieren oder die Branche "KFZ Sachverständigenbüro" einstellen, legt ZEIT.IO
-automatisch eine Honorartabelle mit dem Namen "Default" an, falls es noch keine Honorartabelle gibt. Diese können Sie an Ihre eigenen Honorare anpassen.</p>
+automatisch eine Honorartabelle mit dem Namen "Default" an, falls es noch keine Honorartabelle gibt.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Die Honorartabelle "Default" ist mit Werten von ZEIT.IO vorbelegt.
+Prüfen Sie diese und passen Sie sie an Ihre eigenen Honorare an, bevor Sie die erste Rechnung abschließen.</p>
+</div>
 <h2 id="honorartabellen-verwalten">Honorartabellen verwalten</h2>
 <p>Die Honorartabellen finden Sie im Hauptmenü unter "Buchhaltung" im Bereich "Stammdaten &amp; Bank".
 Hier sehen Sie alle Einträge aller Honorartabellen Ihrer Organisation und können sie nach Tabellenname
@@ -1674,14 +2037,41 @@ und Bemessungsgrundlage filtern.</p>
 <li>Mit dem Button "CSV importieren" können Sie viele Einträge auf einmal importieren.</li>
 <li>Über "CSV Export" unter der Liste exportieren Sie die aktuell gefilterten Einträge.</li>
 </ul>
-<p>Das Importformat entspricht dem Exportformat. Sie können also eine Honorartabelle exportieren,
-in einer Tabellenkalkulation bearbeiten oder um einen neuen Tabellennamen ergänzen und wieder importieren.
-Einträge, die es bereits gibt, werden beim Import als Fehler gemeldet und nicht verändert.</p>
+<p>Änderungen gelten für alle Rechnungen, die Sie danach erstellen. Bereits erstellte Rechnungen und Entwürfe bleiben unverändert.</p>
+<h2 id="honorartabelle-per-csv-importieren">Honorartabelle per CSV importieren</h2>
+<p>Das Importformat entspricht dem Exportformat. Am einfachsten verwenden Sie daher einen Export als Vorlage:</p>
+<ol>
+<li>Klicken Sie unter der Liste der Honorartabellen auf "CSV Export". Es werden die aktuell gefilterten Einträge exportiert.</li>
+<li>Bearbeiten Sie die Datei in einer Tabellenkalkulation, z.B. in Excel oder LibreOffice.</li>
+<li>Speichern Sie die Datei als CSV mit Semikolon als Trennzeichen und der Kodierung UTF-8.</li>
+<li>Klicken Sie auf "CSV importieren", wählen Sie die Datei aus und klicken Sie erneut auf "CSV importieren".</li>
+</ol>
+<p>Eine CSV-Datei sieht zum Beispiel so aus:</p>
+<div class="highlight"><pre><span></span><code>Honorartabelle;Bemessungsgrundlage;Gutachten mit EDV;Gutachten ohne EDV;Schadenbericht / Prognose;Erstellt am;Aktualisiert am
+Tabelle 2027;2.000,00;410,00;492,00;0,00;;
+Tabelle 2027;2.250,00;430,00;516,00;0,00;;
+</code></pre></div>
+<p>Bitte beachten Sie dabei:</p>
+<ul>
+<li>Die Kopfzeile muss unverändert bleiben. An ihr erkennt ZEIT.IO, ob die Zahlen im deutschen (<code>2.000,00</code>)
+  oder im englischen Format (<code>2,000.00</code>) geschrieben sind.</li>
+<li>Jede Zeile muss alle 7 Spalten enthalten. "Erstellt am" und "Aktualisiert am" werden nicht ausgewertet und dürfen leer sein.</li>
+<li>Beträge stehen ohne Währungszeichen in der Datei.</li>
+<li>Der Name der Honorartabelle darf kein Semikolon enthalten.</li>
+</ul>
+<h2 id="bestehende-honorartabelle-per-csv-aktualisieren">Bestehende Honorartabelle per CSV aktualisieren</h2>
+<p>Der Import legt nur <strong>neue</strong> Einträge an. Gibt es in einer Honorartabelle bereits einen Eintrag mit derselben Bemessungsgrundlage,
+dann wird die Zeile als Fehler gemeldet und der vorhandene Eintrag <strong>nicht</strong> überschrieben.
+Um viele Honorare auf einmal zu ändern, haben Sie zwei Möglichkeiten:</p>
+<ul>
+<li><strong>Neue Tabelle anlegen (empfohlen)</strong>: Vergeben Sie in der CSV-Datei einen neuen Namen, z.B. "Tabelle 2027", und importieren Sie sie.
+  Ordnen Sie die neue Tabelle danach Ihren Kunden zu. Die alte Tabelle bleibt so zum Nachrechnen älterer Rechnungen erhalten.</li>
+<li><strong>Einträge ersetzen</strong>: Exportieren Sie die Tabelle zuerst als Sicherung. Löschen Sie dann die alten Einträge
+  und importieren Sie die geänderte Datei unter demselben Namen. Die Zuordnung zu den Kunden bleibt dabei erhalten.</li>
+</ul>
 <h2 id="honorartabelle-einem-kunden-zuordnen">Honorartabelle einem Kunden zuordnen</h2>
 <p>Jeder Kunde hat genau eine Honorartabelle. Sie wählen sie in den Stammdaten des Kunden im Feld "Honorartabelle" aus.
 Wählen Sie "Keine", wenn für diesen Kunden kein Honorar berechnet werden soll.</p>
-<p>Die Honorartabelle des Kunden ist beim Erstellen der Rechnung vorausgewählt. Sie können dort eine andere Honorartabelle auswählen.
-Ist beim Schadensfall bereits eine Honorartabelle oder ein Gutachterhonorar gespeichert, dann hat diese Angabe Vorrang.</p>
 <p>Welche Honorartabelle ein neu angelegter Kunde erhält, legen Sie in den Organisationseinstellungen unter
 "Honorartabelle" fest. Eine Änderung dieser Einstellung wirkt nur auf neue Kunden, bestehende Kunden bleiben unverändert.</p>
 <div class="admonition note">
@@ -1689,74 +2079,253 @@ Ist beim Schadensfall bereits eine Honorartabelle oder ein Gutachterhonorar gesp
 <p>Das Feld "Honorartabelle" beim Kunden und der Menüpunkt in den Organisationseinstellungen sind nur sichtbar,
 wenn als Branche "KFZ Sachverständigenbüro" eingestellt ist.</p>
 </div>
-<h2 id="so-wird-das-honorar-ermittelt">So wird das Honorar ermittelt</h2>
-<p>Für jeden Schadensfall ermittelt ZEIT.IO zuerst den Wert, mit dem in der Honorartabelle nachgeschlagen wird.
-Dafür werden zwei Werte gegeneinander abgewogen:</p>
-<ul>
-<li>die <strong>Summe aus Reparaturkosten (netto) und Wertminderung (netto)</strong></li>
-<li>der <strong>Wiederbeschaffungswert (brutto)</strong></li>
-</ul>
-<p>Es gilt immer der <strong>höhere</strong> der beiden Werte:</p>
+<h2 id="welche-honorartabelle-wird-verwendet">Welche Honorartabelle wird verwendet?</h2>
+<p>Beim Erstellen der Rechnung ist eine Honorartabelle vorausgewählt. Sie können dort jederzeit eine andere auswählen.
+Die Vorauswahl ergibt sich in dieser Reihenfolge:</p>
 <ol>
-<li>Ist die Summe aus Reparaturkosten und Wertminderung <strong>größer</strong> als der Wiederbeschaffungswert,
-   dann wird diese Summe verwendet.</li>
-<li>Andernfalls wird der Wiederbeschaffungswert verwendet.</li>
+<li>die Honorartabelle, die beim Schadensfall gespeichert ist</li>
+<li>die Honorartabelle aus den Stammdaten des Kunden</li>
+<li>die "Honorartabelle für neue Kunden" aus den Organisationseinstellungen</li>
 </ol>
-<p>Mit diesem Wert sucht ZEIT.IO in der ausgewählten Honorartabelle den ersten Eintrag,
-dessen Bemessungsgrundlage <strong>größer oder gleich</strong> dem Wert ist. Je nach Auswahl beim Erstellen der Rechnung
-wird das Honorar aus der Spalte "Gutachten mit EDV" oder "Gutachten ohne EDV" dieses Eintrags auf die Rechnung übernommen.
-Liegt der Wert über der höchsten Bemessungsgrundlage der Tabelle, dann gilt der Eintrag mit der höchsten Bemessungsgrundlage.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>Abzüge, z.B. aufgrund von Vorschäden, werden derzeit noch nicht berücksichtigt.</p>
-</div>
-<h2 id="beispiel">Beispiel</h2>
-<p>Beim Erstellen der Rechnung wurde "Gutachten mit EDV" ausgewählt.
-Die ausgewählte Honorartabelle enthält unter anderem diese beiden Einträge:</p>
+<p>Ist beim Schadensfall keine Honorartabelle, aber bereits ein Gutachterhonorar gespeichert, dann ist keine Tabelle vorausgewählt.</p>
+<h2 id="so-wird-das-honorar-berechnet">So wird das Honorar berechnet</h2>
+<p>Mit den folgenden Schritten können Sie die Position "Honorar" auf jeder Rechnung nachrechnen.</p>
+<h3 id="schritt-1-fallwert-ermitteln">Schritt 1: Fallwert ermitteln</h3>
+<p>ZEIT.IO vergleicht zwei Werte aus dem Schadensfall:</p>
+<ul>
+<li><strong>Instandsetzungsaufwand</strong> = Instandsetzung (netto) + Wertminderung (netto)</li>
+<li><strong>Wiederbeschaffungswert (brutto)</strong></li>
+</ul>
+<p>Der <strong>höhere</strong> der beiden Werte ist der Fallwert. Der Restwert spielt keine Rolle,
+und Abzüge, z.B. aufgrund von Vorschäden, werden nicht berücksichtigt.</p>
+<h3 id="schritt-2-eintrag-in-der-honorartabelle-suchen">Schritt 2: Eintrag in der Honorartabelle suchen</h3>
+<p>Es gilt der Eintrag mit der kleinsten Bemessungsgrundlage, die <strong>größer oder gleich</strong> dem Fallwert ist.
+Es wird also immer auf die nächste Stufe aufgerundet und nicht zwischen zwei Stufen interpoliert.
+Liegt der Fallwert über der höchsten Bemessungsgrundlage, dann gilt der Eintrag mit der höchsten Bemessungsgrundlage.</p>
+<h3 id="schritt-3-honorar-ablesen">Schritt 3: Honorar ablesen</h3>
+<p>Welche Spalte gilt, hängt von der Auswahl beim Erstellen der Rechnung ab:</p>
+<ul>
+<li><strong>Gutachten mit EDV</strong>: Es gilt der Betrag aus der Spalte "Gutachten mit EDV".</li>
+<li><strong>Gutachten ohne EDV</strong>: Es gilt der Betrag aus der Spalte "Gutachten ohne EDV".</li>
+</ul>
+<p>Dieser Betrag steht als Nettobetrag mit der Menge 1 in der Position "Honorar". Die Umsatzsteuer kommt noch hinzu.
+Die Spalte "Schadenbericht / Prognose" wird für die Rechnung derzeit nicht verwendet.</p>
+<h3 id="beispiele">Beispiele</h3>
+<p>Die Honorartabelle enthält unter anderem diese drei Einträge:</p>
 <table>
 <thead>
 <tr>
 <th style="text-align: right;">Bemessungsgrundlage</th>
 <th style="text-align: right;">Gutachten mit EDV</th>
+<th style="text-align: right;">Gutachten ohne EDV</th>
 </tr>
 </thead>
 <tbody>
 <tr>
+<td style="text-align: right;">1.750,00 €</td>
+<td style="text-align: right;">383,57 €</td>
+<td style="text-align: right;">460,28 €</td>
+</tr>
+<tr>
 <td style="text-align: right;">2.000,00 €</td>
-<td style="text-align: right;">510,30 €</td>
+<td style="text-align: right;">402,75 €</td>
+<td style="text-align: right;">483,30 €</td>
 </tr>
 <tr>
 <td style="text-align: right;">2.250,00 €</td>
-<td style="text-align: right;">536,55 €</td>
+<td style="text-align: right;">422,89 €</td>
+<td style="text-align: right;">507,47 €</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Fall 1: Reparaturkosten und Wertminderung sind höher als der Wiederbeschaffungswert</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th style="text-align: right;">Beispiel 1</th>
+<th style="text-align: right;">Beispiel 2</th>
+<th style="text-align: right;">Beispiel 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Instandsetzung (netto)</td>
+<td style="text-align: right;">2.000,00 €</td>
+<td style="text-align: right;">1.700,00 €</td>
+<td style="text-align: right;">1.700,00 €</td>
+</tr>
+<tr>
+<td>+ Wertminderung (netto)</td>
+<td style="text-align: right;">100,00 €</td>
+<td style="text-align: right;">100,00 €</td>
+<td style="text-align: right;">100,00 €</td>
+</tr>
+<tr>
+<td>= Instandsetzungsaufwand</td>
+<td style="text-align: right;">2.100,00 €</td>
+<td style="text-align: right;">1.800,00 €</td>
+<td style="text-align: right;">1.800,00 €</td>
+</tr>
+<tr>
+<td>Wiederbeschaffungswert (brutto)</td>
+<td style="text-align: right;">1.900,00 €</td>
+<td style="text-align: right;">2.000,00 €</td>
+<td style="text-align: right;">2.000,00 €</td>
+</tr>
+<tr>
+<td><strong>Fallwert</strong> (höherer Wert)</td>
+<td style="text-align: right;">2.100,00 €</td>
+<td style="text-align: right;">2.000,00 €</td>
+<td style="text-align: right;">2.000,00 €</td>
+</tr>
+<tr>
+<td>Passende Bemessungsgrundlage</td>
+<td style="text-align: right;">2.250,00 €</td>
+<td style="text-align: right;">2.000,00 €</td>
+<td style="text-align: right;">2.000,00 €</td>
+</tr>
+<tr>
+<td>Art des Gutachtens</td>
+<td style="text-align: right;">mit EDV</td>
+<td style="text-align: right;">mit EDV</td>
+<td style="text-align: right;">ohne EDV</td>
+</tr>
+<tr>
+<td><strong>Honorar netto</strong></td>
+<td style="text-align: right;"><strong>422,89 €</strong></td>
+<td style="text-align: right;"><strong>402,75 €</strong></td>
+<td style="text-align: right;"><strong>483,30 €</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="wo-finde-ich-die-werte">Wo finde ich die Werte?</h3>
 <ul>
-<li>Reparaturkosten netto: 2.000,00 €</li>
-<li>Wertminderung netto: 100,00 €</li>
-<li>Summe netto: 2.100,00 €</li>
-<li>Wiederbeschaffungswert brutto: 1.900,00 €</li>
+<li><strong>Honorartabelle</strong>: Der Name steht in der Beschreibung der Position "Honorar", z.B. "gem. Honorartabelle Default".</li>
+<li><strong>Falldaten</strong>: Klicken Sie unter "Schadensfälle" auf "CSV Export". Der Export enthält für jeden Fall unter anderem die Spalten
+  "Instandsetzung netto", "Wertminderung", "Instandsetzungsaufwand", "Wiederbeschaffungswert brutto" und "Gutachterhonorar".</li>
 </ul>
-<p>Die Summe von 2.100,00 € ist größer als der Wiederbeschaffungswert von 1.900,00 €, also gilt die Summe.
-Der erste Eintrag mit einer Bemessungsgrundlage von mindestens 2.100,00 € ist der Eintrag mit 2.250,00 €.
-Auf der Rechnung steht ein Honorar von <strong>536,55 €</strong>.</p>
-<p><strong>Fall 2: Der Wiederbeschaffungswert ist höher</strong></p>
+<p>Wenn das Honorar nicht mit der Honorartabelle übereinstimmt, wurde die Tabelle möglicherweise nach dem Erstellen der Rechnung geändert,
+oder die Position wurde im Entwurf von Hand angepasst.
+Um einen Entwurf neu zu berechnen, löschen Sie ihn und klicken beim Schadensfall erneut auf "Fakturieren".</p>
+<h3 id="honorar-ohne-honorartabelle">Honorar ohne Honorartabelle</h3>
 <ul>
-<li>Reparaturkosten netto: 1.700,00 €</li>
-<li>Wertminderung netto: 100,00 €</li>
-<li>Summe netto: 1.800,00 €</li>
-<li>Wiederbeschaffungswert brutto: 1.900,00 €</li>
+<li><strong>Eigenes Honorar</strong>: Wählen Sie bei der Honorartabelle "Keine" und tragen Sie das "Gutachterhonorar" von Hand ein.
+  Es wird genau dieser Betrag berechnet, und der Hinweis "gem. Honorartabelle" entfällt.</li>
+<li><strong>Kein Honorar</strong>: Wählen Sie "Keine" und lassen Sie das Gutachterhonorar leer. Die Rechnung enthält dann keine Position "Honorar".</li>
 </ul>
-<p>Die Summe von 1.800,00 € ist kleiner als der Wiederbeschaffungswert von 1.900,00 €, also gilt der Wiederbeschaffungswert.
-Der erste Eintrag mit einer Bemessungsgrundlage von mindestens 1.900,00 € ist der Eintrag mit 2.000,00 €.
-Auf der Rechnung steht ein Honorar von <strong>510,30 €</strong>.</p>
+<p>Die Position "Honorar" fehlt auch, wenn die gewählte Honorartabelle keine Einträge hat oder das Honorar im passenden Eintrag 0,00 € beträgt.</p>
+<h2 id="haufige-fragen">Häufige Fragen</h2>
+<h3 id="was-ist-eine-honorartabelle">Was ist eine Honorartabelle?</h3>
+<p>Eine Honorartabelle ordnet jeder Bemessungsgrundlage ein Gutachterhonorar zu. KFZ-Sachverständigenbüros berechnen damit ihr Honorar abhängig von der Schadenshöhe.</p>
+<h3 id="wie-wird-das-gutachterhonorar-berechnet">Wie wird das Gutachterhonorar berechnet?</h3>
+<p>ZEIT.IO nimmt den höheren Wert aus Instandsetzungsaufwand, also Instandsetzung (netto) plus Wertminderung (netto), und Wiederbeschaffungswert (brutto). In der Honorartabelle gilt der Eintrag mit der nächsten Bemessungsgrundlage, die größer oder gleich diesem Wert ist.</p>
+<h3 id="was-passiert-wenn-der-fallwert-uber-der-hochsten-bemessungsgrundlage-liegt">Was passiert, wenn der Fallwert über der höchsten Bemessungsgrundlage liegt?</h3>
+<p>Dann gilt das Honorar des Eintrags mit der höchsten Bemessungsgrundlage.</p>
+<h3 id="uberschreibt-der-csv-import-vorhandene-eintrage">Überschreibt der CSV-Import vorhandene Einträge?</h3>
+<p>Nein. Der Import legt nur neue Einträge an. Einträge, deren Bemessungsgrundlage es in der Honorartabelle schon gibt, werden als Fehler gemeldet und nicht verändert.</p>
+<h3 id="ist-das-honorar-in-der-honorartabelle-netto-oder-brutto">Ist das Honorar in der Honorartabelle netto oder brutto?</h3>
+<p>Die Honorare in der Honorartabelle sind Nettobeträge. Die Umsatzsteuer kommt auf der Rechnung noch hinzu.</p>
+<h3 id="warum-fehlt-die-position-honorar-auf-der-rechnung">Warum fehlt die Position "Honorar" auf der Rechnung?</h3>
+<p>Entweder wurde "Keine" ausgewählt und kein Gutachterhonorar eingetragen, oder die Honorartabelle hat keine Einträge, oder das Honorar im passenden Eintrag beträgt 0,00 €.</p>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Honorartabellen für KFZ-Sachverständige",
+      "description": "Honorartabelle in ZEIT.IO anlegen, per CSV importieren und aktualisieren. So wird das Gutachterhonorar aus der Bemessungsgrundlage berechnet, mit Beispielen.",
+      "inLanguage": "de",
+      "url": "https://docs.zeit.io/organisationen/honorartabellen/",
+      "mainEntityOfPage": "https://docs.zeit.io/organisationen/honorartabellen/",
+      "author": {
+        "@type": "Organization",
+        "name": "ZEIT.IO",
+        "url": "https://zeit.io"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ZEIT.IO",
+        "url": "https://zeit.io"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Honorartabelle"
+        },
+        {
+          "@type": "Thing",
+          "name": "Gutachterhonorar"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "de",
+      "url": "https://docs.zeit.io/organisationen/honorartabellen/",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Was ist eine Honorartabelle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Eine Honorartabelle ordnet jeder Bemessungsgrundlage ein Gutachterhonorar zu. KFZ-Sachverständigenbüros berechnen damit ihr Honorar abhängig von der Schadenshöhe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie wird das Gutachterhonorar berechnet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ZEIT.IO nimmt den höheren Wert aus Instandsetzungsaufwand, also Instandsetzung (netto) plus Wertminderung (netto), und Wiederbeschaffungswert (brutto). In der Honorartabelle gilt der Eintrag mit der nächsten Bemessungsgrundlage, die größer oder gleich diesem Wert ist."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was passiert, wenn der Fallwert über der höchsten Bemessungsgrundlage liegt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dann gilt das Honorar des Eintrags mit der höchsten Bemessungsgrundlage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Überschreibt der CSV-Import vorhandene Einträge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Der Import legt nur neue Einträge an. Einträge, deren Bemessungsgrundlage es in der Honorartabelle schon gibt, werden als Fehler gemeldet und nicht verändert."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist das Honorar in der Honorartabelle netto oder brutto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die Honorare in der Honorartabelle sind Nettobeträge. Die Umsatzsteuer kommt auf der Rechnung noch hinzu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Warum fehlt die Position \"Honorar\" auf der Rechnung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Entweder wurde \"Keine\" ausgewählt und kein Gutachterhonorar eingetragen, oder die Honorartabelle hat keine Einträge, oder das Honorar im passenden Eintrag beträgt 0,00 €."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 
 
 
 
 
 
+
+  
+  
 
 
 

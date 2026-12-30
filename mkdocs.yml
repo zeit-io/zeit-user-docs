@@ -87,6 +87,9 @@ extra:
       link: https://www.youtube.com/channel/UCStqDRc35lVJ_7Y2RLdBR3g/videos
       name: YouTube
 
+extra_css:
+  - stylesheets/extra.css
+
 theme:
   name: material
   language: de
@@ -100,8 +103,8 @@ theme:
     # Palette toggle for light mode
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: green
-      accent: green
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
@@ -109,7 +112,8 @@ theme:
     # Palette toggle for dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: green
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: Switch to system preference

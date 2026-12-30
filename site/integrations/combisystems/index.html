@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Schadensfälle aus CombiPlus und CombiNext in ZEIT.IO abrechnen: Integration aktivieren, Honorartabelle importieren und das Gutachterhonorar nachrechnen.">
+        <meta name="description" content="Schadensfälle aus CombiPlus und CombiNext in ZEIT.IO abrechnen: So aktivieren Sie die CombiSystems-Integration und erstellen Rechnungen für Schadensfälle.">
       
       
       
@@ -52,6 +52,8 @@
         <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
       
     
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
     
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -137,7 +139,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="green" data-md-color-accent="green"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
     
       <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -147,7 +149,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="green" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
     
       <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -1461,139 +1463,6 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Honorartabelle">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#einzelne-eintrage-andern" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Einzelne Einträge ändern
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#honorartabelle-per-csv-importieren" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Honorartabelle per CSV importieren
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#bestehende-honorartabelle-per-csv-aktualisieren" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Bestehende Honorartabelle per CSV aktualisieren
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#welche-honorartabelle-wird-verwendet" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Welche Honorartabelle wird verwendet?
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#so-wird-das-honorar-berechnet" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        So wird das Honorar berechnet
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="So wird das Honorar berechnet">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#schritt-1-fallwert-ermitteln" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Schritt 1: Fallwert ermitteln
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#schritt-2-eintrag-in-der-honorartabelle-suchen" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Schritt 2: Eintrag in der Honorartabelle suchen
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#schritt-3-honorar-ablesen" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Schritt 3: Honorar ablesen
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#beispiele" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Beispiele
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#wo-finde-ich-die-werte" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Wo finde ich die Werte?
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#honorar-ohne-honorartabelle" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Honorar ohne Honorartabelle
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
 </li>
       
         <li class="md-nav__item">
@@ -1642,43 +1511,32 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#wie-wird-das-honorar-auf-der-rechnung-berechnet" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Wie wird das Honorar auf der Rechnung berechnet?
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#wie-aktualisiere-ich-eine-honorartabelle-per-csv" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Wie aktualisiere ich eine Honorartabelle per CSV?
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#warum-fehlt-die-position-honorar-auf-der-rechnung" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Warum fehlt die Position "Honorar" auf der Rechnung?
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
   <a href="#wird-die-rechnung-automatisch-an-combisystems-ubertragen" class="md-nav__link">
     <span class="md-ellipsis">
       
         Wird die Rechnung automatisch an CombiSystems übertragen?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kann-ich-mehrere-combisystems-mandanten-mit-einer-organisation-verbinden" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kann ich mehrere CombiSystems-Mandanten mit einer Organisation verbinden?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kann-ich-einen-schadensfall-mehrfach-abrechnen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kann ich einen Schadensfall mehrfach abrechnen?
       
     </span>
   </a>
@@ -1897,139 +1755,6 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Honorartabelle">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#einzelne-eintrage-andern" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Einzelne Einträge ändern
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#honorartabelle-per-csv-importieren" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Honorartabelle per CSV importieren
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#bestehende-honorartabelle-per-csv-aktualisieren" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Bestehende Honorartabelle per CSV aktualisieren
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#welche-honorartabelle-wird-verwendet" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Welche Honorartabelle wird verwendet?
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#so-wird-das-honorar-berechnet" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        So wird das Honorar berechnet
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="So wird das Honorar berechnet">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#schritt-1-fallwert-ermitteln" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Schritt 1: Fallwert ermitteln
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#schritt-2-eintrag-in-der-honorartabelle-suchen" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Schritt 2: Eintrag in der Honorartabelle suchen
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#schritt-3-honorar-ablesen" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Schritt 3: Honorar ablesen
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#beispiele" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Beispiele
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#wo-finde-ich-die-werte" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Wo finde ich die Werte?
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#honorar-ohne-honorartabelle" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Honorar ohne Honorartabelle
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
 </li>
       
         <li class="md-nav__item">
@@ -2078,43 +1803,32 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#wie-wird-das-honorar-auf-der-rechnung-berechnet" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Wie wird das Honorar auf der Rechnung berechnet?
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#wie-aktualisiere-ich-eine-honorartabelle-per-csv" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Wie aktualisiere ich eine Honorartabelle per CSV?
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#warum-fehlt-die-position-honorar-auf-der-rechnung" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Warum fehlt die Position "Honorar" auf der Rechnung?
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
   <a href="#wird-die-rechnung-automatisch-an-combisystems-ubertragen" class="md-nav__link">
     <span class="md-ellipsis">
       
         Wird die Rechnung automatisch an CombiSystems übertragen?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kann-ich-mehrere-combisystems-mandanten-mit-einer-organisation-verbinden" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kann ich mehrere CombiSystems-Mandanten mit einer Organisation verbinden?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kann-ich-einen-schadensfall-mehrfach-abrechnen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kann ich einen Schadensfall mehrfach abrechnen?
       
     </span>
   </a>
@@ -2208,8 +1922,7 @@ Prüfen Sie in diesem Fall die Angaben und klicken Sie auf "Speichern".</p>
 <li><strong>API-URL</strong> und <strong>API-Key</strong>: Füllen Sie diese Felder nur aus, wenn Ihre Organisation eine eigene CombiSystems-Instanz nutzt.
   Es müssen immer beide Felder zusammen angegeben werden.</li>
 </ul>
-<p>Beim Aktivieren legt ZEIT.IO automatisch den Artikel "Bilder" an und, falls Ihre Organisation noch keine Honorartabelle hat,
-die Honorartabelle "Default".</p>
+<p>Beim Aktivieren legt ZEIT.IO automatisch den Artikel "Bilder" und bei Bedarf eine <a href="#honorartabelle">Honorartabelle</a> an.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>Fehlt der Menüpunkt "Schadensfälle" im Hauptmenü? Dann aktivieren Sie ihn in den Einstellungen Ihrer Organisation
@@ -2257,7 +1970,7 @@ damit Sie Rechnungen erstellen können.</p>
 </ol>
 <p>Der Rechnungsentwurf enthält diese Positionen:</p>
 <ul>
-<li><strong>Honorar</strong>: Das Gutachterhonorar, siehe <a href="#so-wird-das-honorar-berechnet">So wird das Honorar berechnet</a>.</li>
+<li><strong>Honorar</strong>: Das Gutachterhonorar, siehe <a href="../../organisationen/honorartabellen/#so-wird-das-honorar-berechnet">So wird das Honorar berechnet</a>.</li>
 <li><strong>Bilder</strong>: Die Anzahl der Bilder aus dem Schadensfall, multipliziert mit dem Preis des Artikels "Bilder".
   Voreingestellt sind 2,00 € netto pro Bild. Den Preis können Sie bei den <a href="../../organisationen/rechnungsartikel/">Rechnungsartikeln</a> ändern.</li>
 </ul>
@@ -2266,191 +1979,15 @@ damit Sie Rechnungen erstellen können.</p>
 Falls die Übermittlung an CombiSystems einmal nicht funktioniert hat, können Sie sie im Aktionsmenü der Rechnung mit
 "Senden an CombiSystems" wiederholen.</p>
 <h2 id="honorartabelle">Honorartabelle</h2>
-<p>Die Honorartabelle legt fest, welches Honorar bei welcher Schadenshöhe berechnet wird.
-Sie finden die Honorartabellen im Hauptmenü unter "Buchhaltung" im Bereich "Stammdaten &amp; Bank".
-Jeder Eintrag besteht aus einer <strong>Bemessungsgrundlage</strong>, also der Obergrenze des Fallwerts, und den dazugehörigen Honoraren.
-Alle Einträge mit demselben Namen bilden zusammen eine Tabelle.
-Die einzelnen Felder sind auf der Seite <a href="../../organisationen/honorartabellen/">Honorartabellen</a> beschrieben.</p>
-<div class="admonition warning">
-<p class="admonition-title">Warning</p>
-<p>Die automatisch angelegte Honorartabelle "Default" ist mit Werten von ZEIT.IO vorbelegt.
-Prüfen Sie diese und passen Sie sie an Ihre eigenen Honorare an, bevor Sie die erste Rechnung abschließen.</p>
-</div>
-<h3 id="einzelne-eintrage-andern">Einzelne Einträge ändern</h3>
+<p>Die Honorartabelle legt fest, welches Gutachterhonorar bei welcher Schadenshöhe auf der Rechnung steht.
+Beim Aktivieren der Integration legt ZEIT.IO die Honorartabelle "Default" an, falls es noch keine gibt.
+Prüfen Sie die vorbelegten Werte und passen Sie sie an, bevor Sie die erste Rechnung abschließen.</p>
+<p>Alle Details finden Sie auf der Seite <a href="../../organisationen/honorartabellen/">Honorartabellen</a>:</p>
 <ul>
-<li>Klicken Sie in der Liste auf den Namen oder das Stift-Symbol eines Eintrags, um ihn zu bearbeiten.</li>
-<li>Mit "Neuen Eintrag anlegen" fügen Sie eine weitere Bemessungsgrundlage hinzu.</li>
-<li>Mit "Ausgewählte löschen" löschen Sie alle Einträge, die Sie in der Liste markiert haben.</li>
+<li><a href="../../organisationen/honorartabellen/#honorartabellen-verwalten">Honorartabelle bearbeiten</a></li>
+<li><a href="../../organisationen/honorartabellen/#honorartabelle-per-csv-importieren">Honorartabelle per CSV importieren und aktualisieren</a></li>
+<li><a href="../../organisationen/honorartabellen/#so-wird-das-honorar-berechnet">Honorar auf der Rechnung nachrechnen</a></li>
 </ul>
-<p>Änderungen gelten für alle Rechnungen, die Sie danach erstellen. Bereits erstellte Rechnungen und Entwürfe bleiben unverändert.</p>
-<h3 id="honorartabelle-per-csv-importieren">Honorartabelle per CSV importieren</h3>
-<p>Das Importformat entspricht dem Exportformat. Am einfachsten verwenden Sie daher einen Export als Vorlage:</p>
-<ol>
-<li>Klicken Sie unter der Liste der Honorartabellen auf "CSV Export". Es werden die aktuell gefilterten Einträge exportiert.</li>
-<li>Bearbeiten Sie die Datei in einer Tabellenkalkulation, z.B. in Excel oder LibreOffice.</li>
-<li>Speichern Sie die Datei als CSV mit Semikolon als Trennzeichen und der Kodierung UTF-8.</li>
-<li>Klicken Sie auf "CSV importieren", wählen Sie die Datei aus und klicken Sie erneut auf "CSV importieren".</li>
-</ol>
-<p>Eine CSV-Datei sieht zum Beispiel so aus:</p>
-<div class="highlight"><pre><span></span><code>Honorartabelle;Bemessungsgrundlage;Gutachten mit EDV;Gutachten ohne EDV;Schadenbericht / Prognose;Erstellt am;Aktualisiert am
-Tabelle 2027;2.000,00;410,00;492,00;0,00;;
-Tabelle 2027;2.250,00;430,00;516,00;0,00;;
-</code></pre></div>
-<p>Bitte beachten Sie dabei:</p>
-<ul>
-<li>Die Kopfzeile muss unverändert bleiben. An ihr erkennt ZEIT.IO, ob die Zahlen im deutschen (<code>2.000,00</code>)
-  oder im englischen Format (<code>2,000.00</code>) geschrieben sind.</li>
-<li>Jede Zeile muss alle 7 Spalten enthalten. "Erstellt am" und "Aktualisiert am" werden nicht ausgewertet und dürfen leer sein.</li>
-<li>Beträge stehen ohne Währungszeichen in der Datei.</li>
-<li>Der Name der Honorartabelle darf kein Semikolon enthalten.</li>
-</ul>
-<h3 id="bestehende-honorartabelle-per-csv-aktualisieren">Bestehende Honorartabelle per CSV aktualisieren</h3>
-<p>Der Import legt nur <strong>neue</strong> Einträge an. Gibt es in einer Honorartabelle bereits einen Eintrag mit derselben Bemessungsgrundlage,
-dann wird die Zeile als Fehler gemeldet und der vorhandene Eintrag <strong>nicht</strong> überschrieben.
-Um viele Honorare auf einmal zu ändern, haben Sie zwei Möglichkeiten:</p>
-<ul>
-<li><strong>Neue Tabelle anlegen (empfohlen)</strong>: Vergeben Sie in der CSV-Datei einen neuen Namen, z.B. "Tabelle 2027", und importieren Sie sie.
-  Ordnen Sie die neue Tabelle danach Ihren Kunden zu. Die alte Tabelle bleibt so zum Nachrechnen älterer Rechnungen erhalten.</li>
-<li><strong>Einträge ersetzen</strong>: Exportieren Sie die Tabelle zuerst als Sicherung. Löschen Sie dann die alten Einträge
-  und importieren Sie die geänderte Datei unter demselben Namen. Die Zuordnung zu den Kunden bleibt dabei erhalten.</li>
-</ul>
-<h3 id="welche-honorartabelle-wird-verwendet">Welche Honorartabelle wird verwendet?</h3>
-<p>Beim Erstellen der Rechnung ist eine Honorartabelle vorausgewählt. Sie können dort jederzeit eine andere auswählen.
-Die Vorauswahl ergibt sich in dieser Reihenfolge:</p>
-<ol>
-<li>die Honorartabelle, die beim Schadensfall gespeichert ist</li>
-<li>die Honorartabelle aus den Stammdaten des Kunden</li>
-<li>die "Honorartabelle für neue Kunden" aus den Einstellungen Ihrer Organisation</li>
-</ol>
-<p>Ist beim Schadensfall keine Honorartabelle, aber bereits ein Gutachterhonorar gespeichert, dann ist keine Tabelle vorausgewählt.</p>
-<p>Die "Honorartabelle für neue Kunden" ändern Sie in den Einstellungen unter "Honorartabelle".
-Dieser Menüpunkt und das Feld "Honorartabelle" in den Stammdaten des Kunden erscheinen nur, wenn als Branche "KFZ Sachverständigenbüro" eingestellt ist.</p>
-<h2 id="so-wird-das-honorar-berechnet">So wird das Honorar berechnet</h2>
-<p>Mit den folgenden Schritten können Sie die Position "Honorar" auf jeder Rechnung nachrechnen.</p>
-<h3 id="schritt-1-fallwert-ermitteln">Schritt 1: Fallwert ermitteln</h3>
-<p>ZEIT.IO vergleicht zwei Werte aus dem Schadensfall:</p>
-<ul>
-<li><strong>Instandsetzungsaufwand</strong> = Instandsetzung netto + Wertminderung</li>
-<li><strong>Wiederbeschaffungswert brutto</strong></li>
-</ul>
-<p>Der <strong>höhere</strong> der beiden Werte ist der Fallwert. Der Restwert spielt keine Rolle,
-und Abzüge, z.B. aufgrund von Vorschäden, werden nicht berücksichtigt.</p>
-<h3 id="schritt-2-eintrag-in-der-honorartabelle-suchen">Schritt 2: Eintrag in der Honorartabelle suchen</h3>
-<p>Es gilt der Eintrag mit der kleinsten Bemessungsgrundlage, die <strong>größer oder gleich</strong> dem Fallwert ist.
-Es wird also immer auf die nächste Stufe aufgerundet und nicht zwischen zwei Stufen interpoliert.
-Liegt der Fallwert über der höchsten Bemessungsgrundlage, dann gilt der Eintrag mit der höchsten Bemessungsgrundlage.</p>
-<h3 id="schritt-3-honorar-ablesen">Schritt 3: Honorar ablesen</h3>
-<p>Welche Spalte gilt, hängt von der Auswahl beim Erstellen der Rechnung ab:</p>
-<ul>
-<li><strong>Gutachten mit EDV</strong>: Es gilt der Betrag aus der Spalte "Gutachten mit EDV".</li>
-<li><strong>Gutachten ohne EDV</strong>: Es gilt der Betrag aus der Spalte "Gutachten ohne EDV".</li>
-</ul>
-<p>Dieser Betrag steht als Nettobetrag mit der Menge 1 in der Position "Honorar". Die Umsatzsteuer kommt noch hinzu.
-Die Spalte "Schadenbericht / Prognose" wird für die Rechnung derzeit nicht verwendet.</p>
-<h3 id="beispiele">Beispiele</h3>
-<p>Die Honorartabelle enthält unter anderem diese drei Einträge:</p>
-<table>
-<thead>
-<tr>
-<th style="text-align: right;">Bemessungsgrundlage</th>
-<th style="text-align: right;">Gutachten mit EDV</th>
-<th style="text-align: right;">Gutachten ohne EDV</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: right;">1.750,00 €</td>
-<td style="text-align: right;">383,57 €</td>
-<td style="text-align: right;">460,28 €</td>
-</tr>
-<tr>
-<td style="text-align: right;">2.000,00 €</td>
-<td style="text-align: right;">402,75 €</td>
-<td style="text-align: right;">483,30 €</td>
-</tr>
-<tr>
-<td style="text-align: right;">2.250,00 €</td>
-<td style="text-align: right;">422,89 €</td>
-<td style="text-align: right;">507,47 €</td>
-</tr>
-</tbody>
-</table>
-<table>
-<thead>
-<tr>
-<th></th>
-<th style="text-align: right;">Beispiel 1</th>
-<th style="text-align: right;">Beispiel 2</th>
-<th style="text-align: right;">Beispiel 3</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Instandsetzung netto</td>
-<td style="text-align: right;">2.000,00 €</td>
-<td style="text-align: right;">1.700,00 €</td>
-<td style="text-align: right;">1.700,00 €</td>
-</tr>
-<tr>
-<td>+ Wertminderung</td>
-<td style="text-align: right;">100,00 €</td>
-<td style="text-align: right;">100,00 €</td>
-<td style="text-align: right;">100,00 €</td>
-</tr>
-<tr>
-<td>= Instandsetzungsaufwand</td>
-<td style="text-align: right;">2.100,00 €</td>
-<td style="text-align: right;">1.800,00 €</td>
-<td style="text-align: right;">1.800,00 €</td>
-</tr>
-<tr>
-<td>Wiederbeschaffungswert brutto</td>
-<td style="text-align: right;">1.900,00 €</td>
-<td style="text-align: right;">2.000,00 €</td>
-<td style="text-align: right;">2.000,00 €</td>
-</tr>
-<tr>
-<td><strong>Fallwert</strong> (höherer Wert)</td>
-<td style="text-align: right;">2.100,00 €</td>
-<td style="text-align: right;">2.000,00 €</td>
-<td style="text-align: right;">2.000,00 €</td>
-</tr>
-<tr>
-<td>Passende Bemessungsgrundlage</td>
-<td style="text-align: right;">2.250,00 €</td>
-<td style="text-align: right;">2.000,00 €</td>
-<td style="text-align: right;">2.000,00 €</td>
-</tr>
-<tr>
-<td>Art des Gutachtens</td>
-<td style="text-align: right;">mit EDV</td>
-<td style="text-align: right;">mit EDV</td>
-<td style="text-align: right;">ohne EDV</td>
-</tr>
-<tr>
-<td><strong>Honorar netto</strong></td>
-<td style="text-align: right;"><strong>422,89 €</strong></td>
-<td style="text-align: right;"><strong>402,75 €</strong></td>
-<td style="text-align: right;"><strong>483,30 €</strong></td>
-</tr>
-</tbody>
-</table>
-<h3 id="wo-finde-ich-die-werte">Wo finde ich die Werte?</h3>
-<ul>
-<li><strong>Honorartabelle</strong>: Der Name steht in der Beschreibung der Position "Honorar", z.B. "gem. Honorartabelle Default".</li>
-<li><strong>Falldaten</strong>: Klicken Sie unter "Schadensfälle" auf "CSV Export". Der Export enthält für jeden Fall unter anderem die Spalten
-  "Instandsetzung netto", "Wertminderung", "Instandsetzungsaufwand", "Wiederbeschaffungswert brutto" und "Gutachterhonorar".</li>
-</ul>
-<p>Wenn das Honorar nicht mit der Honorartabelle übereinstimmt, wurde die Tabelle möglicherweise nach dem Erstellen der Rechnung geändert,
-oder die Position wurde im Entwurf von Hand angepasst.
-Um einen Entwurf neu zu berechnen, löschen Sie ihn und klicken beim Schadensfall erneut auf "Fakturieren".</p>
-<h3 id="honorar-ohne-honorartabelle">Honorar ohne Honorartabelle</h3>
-<ul>
-<li><strong>Eigenes Honorar</strong>: Wählen Sie bei der Honorartabelle "Keine" und tragen Sie das "Gutachterhonorar" von Hand ein.
-  Es wird genau dieser Betrag berechnet, und der Hinweis "gem. Honorartabelle" entfällt.</li>
-<li><strong>Kein Honorar</strong>: Wählen Sie "Keine" und lassen Sie das Gutachterhonorar leer. Die Rechnung enthält dann keine Position "Honorar".</li>
-</ul>
-<p>Die Position "Honorar" fehlt auch, wenn die gewählte Honorartabelle keine Einträge hat oder das Honorar im passenden Eintrag 0,00 € beträgt.</p>
 <h2 id="fehlermeldungen-beim-laden-eines-schadensfalls">Fehlermeldungen beim Laden eines Schadensfalls</h2>
 <table>
 <thead>
@@ -2483,14 +2020,12 @@ Um einen Entwurf neu zu berechnen, löschen Sie ihn und klicken beim Schadensfal
 <p>CombiPlus und CombiNext unterstützen die Integration mit ZEIT.IO. Die alte Desktop-Version von CombiSystems wird nicht unterstützt.</p>
 <h3 id="muss-ich-die-integration-in-combiplus-oder-combinext-extra-aktivieren">Muss ich die Integration in CombiPlus oder CombiNext extra aktivieren?</h3>
 <p>Ja. Die ZEIT.IO-Integration muss in CombiPlus und in CombiNext aktiv eingeschaltet werden. Zusätzlich muss sie in ZEIT.IO in den Einstellungen der Organisation unter "AddOns" aktiviert werden.</p>
-<h3 id="wie-wird-das-honorar-auf-der-rechnung-berechnet">Wie wird das Honorar auf der Rechnung berechnet?</h3>
-<p>ZEIT.IO nimmt den höheren Wert aus Instandsetzungsaufwand (Instandsetzung netto plus Wertminderung) und Wiederbeschaffungswert brutto. In der Honorartabelle gilt dann der Eintrag mit der nächsten Bemessungsgrundlage, die größer oder gleich diesem Wert ist. Je nach Auswahl wird das Honorar für ein Gutachten mit EDV oder ohne EDV berechnet.</p>
-<h3 id="wie-aktualisiere-ich-eine-honorartabelle-per-csv">Wie aktualisiere ich eine Honorartabelle per CSV?</h3>
-<p>Importieren Sie die geänderten Honorare unter einem neuen Tabellennamen und ordnen Sie die neue Tabelle Ihren Kunden zu. Alternativ löschen Sie die alten Einträge und importieren die Datei unter demselben Namen. Vorhandene Einträge werden beim Import nicht überschrieben.</p>
-<h3 id="warum-fehlt-die-position-honorar-auf-der-rechnung">Warum fehlt die Position "Honorar" auf der Rechnung?</h3>
-<p>Die Position "Honorar" fehlt, wenn als Honorartabelle "Keine" ausgewählt und kein Gutachterhonorar eingetragen ist, wenn die Honorartabelle keine Einträge hat oder wenn das Honorar im passenden Eintrag 0,00 € beträgt.</p>
 <h3 id="wird-die-rechnung-automatisch-an-combisystems-ubertragen">Wird die Rechnung automatisch an CombiSystems übertragen?</h3>
 <p>Ja. Sobald Sie die Rechnung abschließen, übermittelt ZEIT.IO die Rechnungsnummer, die Beträge und das Rechnungsdokument an CombiSystems.</p>
+<h3 id="kann-ich-mehrere-combisystems-mandanten-mit-einer-organisation-verbinden">Kann ich mehrere CombiSystems-Mandanten mit einer Organisation verbinden?</h3>
+<p>Ja. Zusätzlich zum ersten Mandanten können Sie bis zu 5 weitere Paare aus Mandanten-ID und Kunden-ID angeben.</p>
+<h3 id="kann-ich-einen-schadensfall-mehrfach-abrechnen">Kann ich einen Schadensfall mehrfach abrechnen?</h3>
+<p>Nein. Pro Schadensfall ist nur eine Rechnung möglich. Wenn Sie die Rechnung stornieren, können Sie den Schadensfall erneut abrechnen.</p>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -2498,7 +2033,7 @@ Um einen Entwurf neu zu berechnen, löschen Sie ihn und klicken beim Schadensfal
     {
       "@type": "TechArticle",
       "headline": "CombiSystems-Integration für CombiPlus und CombiNext",
-      "description": "Schadensfälle aus CombiPlus und CombiNext in ZEIT.IO abrechnen: Integration aktivieren, Honorartabelle importieren und das Gutachterhonorar nachrechnen.",
+      "description": "Schadensfälle aus CombiPlus und CombiNext in ZEIT.IO abrechnen: So aktivieren Sie die CombiSystems-Integration und erstellen Rechnungen für Schadensfälle.",
       "inLanguage": "de",
       "url": "https://docs.zeit.io/integrations/combisystems/",
       "mainEntityOfPage": "https://docs.zeit.io/integrations/combisystems/",
@@ -2552,34 +2087,26 @@ Um einen Entwurf neu zu berechnen, löschen Sie ihn und klicken beim Schadensfal
         },
         {
           "@type": "Question",
-          "name": "Wie wird das Honorar auf der Rechnung berechnet?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "ZEIT.IO nimmt den höheren Wert aus Instandsetzungsaufwand (Instandsetzung netto plus Wertminderung) und Wiederbeschaffungswert brutto. In der Honorartabelle gilt dann der Eintrag mit der nächsten Bemessungsgrundlage, die größer oder gleich diesem Wert ist. Je nach Auswahl wird das Honorar für ein Gutachten mit EDV oder ohne EDV berechnet."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Wie aktualisiere ich eine Honorartabelle per CSV?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Importieren Sie die geänderten Honorare unter einem neuen Tabellennamen und ordnen Sie die neue Tabelle Ihren Kunden zu. Alternativ löschen Sie die alten Einträge und importieren die Datei unter demselben Namen. Vorhandene Einträge werden beim Import nicht überschrieben."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Warum fehlt die Position \"Honorar\" auf der Rechnung?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Die Position \"Honorar\" fehlt, wenn als Honorartabelle \"Keine\" ausgewählt und kein Gutachterhonorar eingetragen ist, wenn die Honorartabelle keine Einträge hat oder wenn das Honorar im passenden Eintrag 0,00 € beträgt."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "Wird die Rechnung automatisch an CombiSystems übertragen?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Ja. Sobald Sie die Rechnung abschließen, übermittelt ZEIT.IO die Rechnungsnummer, die Beträge und das Rechnungsdokument an CombiSystems."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich mehrere CombiSystems-Mandanten mit einer Organisation verbinden?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Zusätzlich zum ersten Mandanten können Sie bis zu 5 weitere Paare aus Mandanten-ID und Kunden-ID angeben."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich einen Schadensfall mehrfach abrechnen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Pro Schadensfall ist nur eine Rechnung möglich. Wenn Sie die Rechnung stornieren, können Sie den Schadensfall erneut abrechnen."
           }
         }
       ]

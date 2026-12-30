@@ -1,5 +1,19 @@
+/* ZEIT.IO brand colors. #21883d is --primary in the ZEIT.IO app. */
 :root {
-    --md-primary-fg-color:        #EE0F0F;
-    --md-primary-fg-color--light: #ECB7B7;
-    --md-primary-fg-color--dark:  #90030C;
+    --md-primary-fg-color:             #21883d;
+    --md-primary-fg-color--light:      #5dc580;
+    --md-primary-fg-color--dark:       #176b2e;
+    --md-accent-fg-color:              #176b2e;
+    --md-accent-fg-color--transparent: #21883d1a;
+}
+
+[data-md-color-scheme="default"] {
+    --md-typeset-a-color: #21883d;
+}
+
+/* The brand green is too dark for text on the dark background. */
+[data-md-color-scheme="slate"] {
+    --md-typeset-a-color:              #5dc580;
+    --md-accent-fg-color:              #89d59d;
+    --md-accent-fg-color--transparent: #5dc5801a;
 }
